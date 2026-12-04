@@ -78,6 +78,22 @@ Homepage: https://github.com/cli/cli
 Description: GitHub’s official command line tool.
 License: MIT
 
+Package: gh
+Version: 2.106.1
+Architecture: i386
+Maintainer: GitHub
+Installed-Size: 38544
+Depends: git
+Filename: pool/main/g/gh/gh_2.106.1_linux_386.deb
+Size: 14307208
+MD5sum: 40794df9225ab8e386efb1c7b933ec9e
+SHA1: f49f2e7ffc1912a801e3213612544ba602fcb668
+SHA256: 4c7bdfdddb1509269ae2361c2389d4fb29c20408e47d75ec6a3a672385fcdb2e
+Priority: optional
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+License: MIT
+
 Package: tixati
 Version: 3.41-1
 Architecture: i386

@@ -153,8 +153,8 @@ footer{max-width:1460px;margin:0 auto;padding:22px 26px 50px;border-top:1px soli
     <div class="brand">packages<i>/</i></div>
     <div class="topmeta">
       <span><b>5</b> packages</span>
-      <span><b>462</b> releases indexed</span>
-      <span>updated <b>2026-12-03 06:47 UTC</b></span>
+      <span><b>464</b> releases indexed</span>
+      <span>updated <b>2026-12-04 07:41 UTC</b></span>
     </div>
     <div class="topspacer"></div>
     <button class="ghost-btn" onclick="toggleGuide()" aria-expanded="false" aria-controls="guide">Setup guide</button>
@@ -188,7 +188,7 @@ footer{max-width:1460px;margin:0 auto;padding:22px 26px 50px;border-top:1px soli
   <aside class="rail" aria-label="Packages">
     <p class="rail-head">Packages</p>
     <button class="rail-btn" data-app="all" aria-pressed="true" onclick="selectApp('all')"><span class="rail-name">All packages</span><span class="rail-meta">combined index</span></button>
-    <button class="rail-btn" data-app="apidog" onclick="selectApp('apidog')" aria-label="Show Apidog versions"><span class="rail-name">Apidog</span><span class="rail-meta">2.8.56 <em>2</em></span></button><button class="rail-btn" data-app="gh" onclick="selectApp('gh')" aria-label="Show GitHub CLI versions"><span class="rail-name">GitHub CLI</span><span class="rail-meta">2.106.0 <em>213</em></span></button><button class="rail-btn" data-app="mattermost-desktop" onclick="selectApp('mattermost-desktop')" aria-label="Show Mattermost Desktop versions"><span class="rail-name">Mattermost Desktop</span><span class="rail-meta">6.4.0 <em>201</em></span></button><button class="rail-btn" data-app="rustdesk" onclick="selectApp('rustdesk')" aria-label="Show RustDesk versions"><span class="rail-name">RustDesk</span><span class="rail-meta">1.5.3 <em>40</em></span></button><button class="rail-btn" data-app="tixati" onclick="selectApp('tixati')" aria-label="Show Tixati versions"><span class="rail-name">Tixati</span><span class="rail-meta">3.44 <em>6</em></span></button>
+    <button class="rail-btn" data-app="apidog" onclick="selectApp('apidog')" aria-label="Show Apidog versions"><span class="rail-name">Apidog</span><span class="rail-meta">2.8.56 <em>2</em></span></button><button class="rail-btn" data-app="gh" onclick="selectApp('gh')" aria-label="Show GitHub CLI versions"><span class="rail-name">GitHub CLI</span><span class="rail-meta">2.106.1 <em>214</em></span></button><button class="rail-btn" data-app="mattermost-desktop" onclick="selectApp('mattermost-desktop')" aria-label="Show Mattermost Desktop versions"><span class="rail-name">Mattermost Desktop</span><span class="rail-meta">6.4.1 <em>202</em></span></button><button class="rail-btn" data-app="rustdesk" onclick="selectApp('rustdesk')" aria-label="Show RustDesk versions"><span class="rail-name">RustDesk</span><span class="rail-meta">1.5.3 <em>40</em></span></button><button class="rail-btn" data-app="tixati" onclick="selectApp('tixati')" aria-label="Show Tixati versions"><span class="rail-name">Tixati</span><span class="rail-meta">3.44 <em>6</em></span></button>
   </aside>
   <main class="details" id="details">
   <section class="detail" id="app-apidog" data-app="apidog" aria-labelledby="title-apidog">
@@ -236,10 +236,10 @@ footer{max-width:1460px;margin:0 auto;padding:22px 26px 50px;border-top:1px soli
     <div class="detail-head">
       <div>
         <p class="eyebrow">package registry / gh</p>
-        <h2 id="title-gh">GitHub CLI<span class="latest-inline">2.106.0</span></h2>
+        <h2 id="title-gh">GitHub CLI<span class="latest-inline">2.106.1</span></h2>
         <p class="detail-desc">GitHub's official command line tool <span class="sep">/</span> <a href="https://github.com/cli/cli/releases">Releases</a></p>
       </div>
-      <div class="head-stat"><strong>213</strong><span>versions indexed</span></div>
+      <div class="head-stat"><strong>214</strong><span>versions indexed</span></div>
     </div>
     <div class="install-strip" aria-label="Install commands">
       <div class="icmd"><span class="iprompt">apt</span><code>apt install gh</code><button class="cp" data-cmd="apt install gh" onclick="copyCmd(this)" aria-label="Copy apt install command">copy</button></div>
@@ -248,15 +248,22 @@ footer{max-width:1460px;margin:0 auto;padding:22px 26px 50px;border-top:1px soli
     </div>
     <div class="panel-tools">
       <label class="vsearch"><span>Filter this package</span><input type="search" placeholder="2.8. or 2025" oninput="filterRows()" aria-label="Filter versions of GitHub CLI"></label>
-      <span class="count" aria-live="polite">213 versions</span>
+      <span class="count" aria-live="polite">214 versions</span>
     </div>
     <div class="tablewrap">
       <table>
         <caption class="sr-only">GitHub CLI release history with platform installers</caption>
         <thead><tr><th scope="col">Version</th><th scope="col">Released</th><th scope="col">Installers by platform</th><th scope="col">Copy</th><th scope="col">Info</th></tr></thead>
         <tbody id="tbody-gh">
-        <tr class="vrow latest" data-has="">
-          <td class="vcell"><span class="vnum">2.106.0</span><span class="badge">latest</span></td>
+        <tr class="vrow latest" data-has="linux">
+          <td class="vcell"><span class="vnum">2.106.1</span><span class="badge">latest</span></td>
+          <td class="dcell">2026-12-04</td>
+          <td class="icell"><div class="grp" data-os="linux"><span class="oslabel">Linux</span><span class="chips"><a class="chip local" href="https://babico.github.io/packages/pool/main/g/gh/gh_2.106.1_linux_amd64.deb" aria-label="GitHub CLI 2.106.1 Linux amd64 deb">amd64</a><a class="chip local" href="https://babico.github.io/packages/pool/main/g/gh/gh_2.106.1_linux_arm64.deb" aria-label="GitHub CLI 2.106.1 Linux arm64 deb">arm64</a><a class="chip local" href="https://babico.github.io/packages/pool/main/g/gh/gh_2.106.1_linux_armv6.deb" aria-label="GitHub CLI 2.106.1 Linux armhf deb">armhf</a><a class="chip local" href="https://babico.github.io/packages/pool/main/g/gh/gh_2.106.1_linux_386.deb" aria-label="GitHub CLI 2.106.1 Linux i386 deb">i386</a></span></div></td>
+          <td class="acell"><button class="cp" data-cmd="apt install gh=2.106.1" onclick="copyCmd(this)" aria-label="Copy apt install gh=2.106.1">apt</button><button class="cp" data-cmd="brew install gh" onclick="copyCmd(this)" aria-label="Copy brew install gh">brew</button></td>
+          <td class="lcell"><a class="notes" href="https://github.com/cli/cli/releases/tag/v2.106.1" aria-label="GitHub CLI 2.106.1 release notes">notes</a></td>
+        </tr>
+        <tr class="vrow" data-has="">
+          <td class="vcell"><span class="vnum">2.106.0</span></td>
           <td class="dcell">2026-11-25</td>
           <td class="icell"></td>
           <td class="acell"><button class="cp" data-cmd="brew install gh" onclick="copyCmd(this)" aria-label="Copy brew install gh">brew</button></td>
@@ -1754,10 +1761,10 @@ footer{max-width:1460px;margin:0 auto;padding:22px 26px 50px;border-top:1px soli
     <div class="detail-head">
       <div>
         <p class="eyebrow">package registry / mattermost-desktop</p>
-        <h2 id="title-mattermost-desktop">Mattermost Desktop<span class="latest-inline">6.4.0</span></h2>
+        <h2 id="title-mattermost-desktop">Mattermost Desktop<span class="latest-inline">6.4.1</span></h2>
         <p class="detail-desc">Mattermost desktop application for team messaging <span class="sep">/</span> <a href="https://github.com/mattermost/desktop/releases">Releases</a></p>
       </div>
-      <div class="head-stat"><strong>201</strong><span>versions indexed</span></div>
+      <div class="head-stat"><strong>202</strong><span>versions indexed</span></div>
     </div>
     <div class="install-strip" aria-label="Install commands">
       <div class="icmd"><span class="iprompt">apt</span><code>apt install mattermost-desktop</code><button class="cp" data-cmd="apt install mattermost-desktop" onclick="copyCmd(this)" aria-label="Copy apt install command">copy</button></div>
@@ -1766,15 +1773,22 @@ footer{max-width:1460px;margin:0 auto;padding:22px 26px 50px;border-top:1px soli
     </div>
     <div class="panel-tools">
       <label class="vsearch"><span>Filter this package</span><input type="search" placeholder="2.8. or 2025" oninput="filterRows()" aria-label="Filter versions of Mattermost Desktop"></label>
-      <span class="count" aria-live="polite">201 versions</span>
+      <span class="count" aria-live="polite">202 versions</span>
     </div>
     <div class="tablewrap">
       <table>
         <caption class="sr-only">Mattermost Desktop release history with platform installers</caption>
         <thead><tr><th scope="col">Version</th><th scope="col">Released</th><th scope="col">Installers by platform</th><th scope="col">Copy</th><th scope="col">Info</th></tr></thead>
         <tbody id="tbody-mattermost-desktop">
-        <tr class="vrow latest" data-has="linux win mac">
-          <td class="vcell"><span class="vnum">6.4.0</span><span class="badge">latest</span></td>
+        <tr class="vrow latest" data-has="">
+          <td class="vcell"><span class="vnum">6.4.1</span><span class="badge">latest</span></td>
+          <td class="dcell">2026-12-03</td>
+          <td class="icell"></td>
+          <td class="acell"><button class="cp" data-cmd="brew install mattermost-desktop" onclick="copyCmd(this)" aria-label="Copy brew install mattermost-desktop">brew</button></td>
+          <td class="lcell"><a class="notes" href="https://github.com/mattermost/desktop/releases/tag/v6.4.1" aria-label="Mattermost Desktop 6.4.1 release notes">notes</a></td>
+        </tr>
+        <tr class="vrow" data-has="linux win mac">
+          <td class="vcell"><span class="vnum">6.4.0</span></td>
           <td class="dcell">2026-11-16</td>
           <td class="icell"><div class="grp" data-os="linux"><span class="oslabel">Linux</span><span class="chips"><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop_6.4.0-1_amd64.deb" rel="noopener" aria-label="Mattermost Desktop 6.4.0 Linux amd64">amd64</a><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop_6.4.0-1_arm64.deb" rel="noopener" aria-label="Mattermost Desktop 6.4.0 Linux arm64">arm64</a></span></div><div class="grp" data-os="win"><span class="oslabel">Windows</span><span class="chips"><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-arm64.msi" rel="noopener" aria-label="Mattermost Desktop 6.4.0 Windows arm64">arm64</a><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-arm64.zip" rel="noopener" aria-label="Mattermost Desktop 6.4.0 Windows arm64">arm64</a><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-x64.msi" rel="noopener" aria-label="Mattermost Desktop 6.4.0 Windows amd64">amd64</a><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-win-x64.zip" rel="noopener" aria-label="Mattermost Desktop 6.4.0 Windows amd64">amd64</a></span></div><div class="grp" data-os="mac"><span class="oslabel">macOS</span><span class="chips"><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-arm64.dmg" rel="noopener" aria-label="Mattermost Desktop 6.4.0 macOS arm64">arm64</a><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-arm64.zip" rel="noopener" aria-label="Mattermost Desktop 6.4.0 macOS arm64">arm64</a><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-x64.dmg" rel="noopener" aria-label="Mattermost Desktop 6.4.0 macOS amd64">amd64</a><a class="chip" href="https://github.com/mattermost/desktop/releases/download/v6.4.0/mattermost-desktop-6.4.0-mac-x64.zip" rel="noopener" aria-label="Mattermost Desktop 6.4.0 macOS amd64">amd64</a></span></div></td>
           <td class="acell"><button class="cp" data-cmd="apt install mattermost-desktop=6.4.0" onclick="copyCmd(this)" aria-label="Copy apt install mattermost-desktop=6.4.0">apt</button><button class="cp" data-cmd="scoop install mattermost-desktop@6.4.0" onclick="copyCmd(this)" aria-label="Copy scoop install mattermost-desktop@6.4.0">scoop</button><button class="cp" data-cmd="brew install mattermost-desktop" onclick="copyCmd(this)" aria-label="Copy brew install mattermost-desktop">brew</button></td>
@@ -3577,7 +3591,7 @@ brew install &lt;package&gt;</pre></div>
 
 <footer>
   <span>Unofficial mirror — upstream projects keep their own licenses.</span>
-  <span><a href="https://github.com/babico/packages">Repository</a> · generated 2026-12-03 06:47 UTC</span>
+  <span><a href="https://github.com/babico/packages">Repository</a> · generated 2026-12-04 07:41 UTC</span>
 </footer>
 
 <script>

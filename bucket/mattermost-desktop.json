@@ -1,17 +1,17 @@
 {
-    "version": "6.2.2",
+    "version": "6.4.1",
     "description": "Mattermost desktop application for team messaging",
     "homepage": "https://mattermost.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mattermost/desktop/releases/download/v6.2.2/mattermost-desktop-6.2.2-win-x64.msi",
-            "hash": "0caa476473ba09f5b9ebc24eeeeeb485e94d7b9aa5d36e27227dbe4dbce7152b"
+            "url": "https://github.com/mattermost/desktop/releases/download/v6.4.1/mattermost-desktop-6.4.1-win-x64.msi",
+            "hash": "ead655b5a4968b5aeaeb767576de1fd9db30983b403ab2999623640ba031177f"
         }
     },
     "installer": {
         "script": [
-            "msiexec /i \"$dir\\mattermost-desktop-6.2.2-win-x64.msi\" /qn /norestart"
+            "msiexec /i \"$dir\\mattermost-desktop-6.4.1-win-x64.msi\" /qn /norestart"
         ]
     },
     "uninstaller": {
