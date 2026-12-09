@@ -1,5 +1,16 @@
 [
   {
+    "version": "1.5.5",
+    "released_at": "2026-12-08T11:40:02Z",
+    "added_at": "2026-12-09T03:35:53Z",
+    "archs": [
+      "amd64",
+      "arm64",
+      "armhf"
+    ],
+    "assets": []
+  },
+  {
     "version": "1.5.4",
     "released_at": "2026-12-05T04:25:33Z",
     "added_at": "2026-12-07T07:28:44Z",

@@ -5,15 +5,15 @@ class Rustdesk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.dmg"
-      sha256 "efac60042299af7e924c2fb0f1139cfee94bce05bd5e073a2e7cbc423af598ab"
+      url "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg"
+      sha256 "9ba7e31579d205f8e45aa2701f476f0bd42800f816a98167adec51202c98eb0a"
     end
     on_intel do
-      url "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.dmg"
-      sha256 "cfeeefec7576a4a2c2ab1d438edbb83060121c5c35db462de021a938873a0a00"
+      url "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.dmg"
+      sha256 "394f9951c073bc5c6e26a99fe91da84f97287fb4ba933f626bd1afeb90a0120c"
     end
 
-    version "1.5.4"
+    version "1.5.5"
 
     def install
       system "hdiutil", "attach", "-nobrowse", "-mountpoint", "#{var}/mount", pkgfiles.first
@@ -24,9 +24,9 @@ class Rustdesk < Formula
   end
 
   on_linux do
-    url "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-x86_64.deb"
-    sha256 "a211bbc1bc90c613fc337d3d93030f0e922a37bb6c53126f3a36a3c678f0a696"
-    version "1.5.4"
+    url "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.deb"
+    sha256 "351ad84e10042e061170287ef5332c9fd8d2c8a41596441ea1fefbc452f4f26f"
+    version "1.5.5"
 
     def install
       system "dpkg", "-x", pkgfiles.first, "."
