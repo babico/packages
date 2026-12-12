@@ -146,20 +146,3 @@ Homepage: http://www.tixati.com
 Description: Tixati P2P Client
  Tixati P2P Client
 
-Package: tixati
-Version: 3.45-1
-Architecture: i386
-Maintainer: Tixati-support <support@tixati.com>
-Installed-Size: 35000
-Depends: libc6 (>= 2.7), libgtk-3-0 (>= 3.6.0), zlib1g (>= 1:1.1.4)
-Filename: pool/main/t/tixati/tixati_3.45-1_i686.deb
-Size: 19314132
-MD5sum: 705b717fda35aa76a66f0e3ee823b546
-SHA1: d11dd2bf4d96089b546983fd1eea85d4347e4d59
-SHA256: a55769ae688e40dbd1bf2b3489cc0736cf8c17ad82c577a6323a0fb418df7097
-Section: Network
-Priority: optional
-Homepage: http://www.tixati.com
-Description: Tixati P2P Client
- Tixati P2P Client
-
