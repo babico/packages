@@ -114,22 +114,6 @@ Homepage: https://github.com/cli/cli
 Description: GitHub’s official command line tool.
 License: MIT
 
-Package: gh
-Version: 2.107.0
-Architecture: amd64
-Maintainer: GitHub
-Installed-Size: 41143
-Depends: git
-Filename: pool/main/g/gh/gh_2.107.0_linux_amd64.deb
-Size: 15291238
-MD5sum: b67b224aa2dd209b863c4df99801d5e7
-SHA1: a427e429f5c67a618fb53e975700afa08d006ea5
-SHA256: eef63efde703127117947baa68b4b21d29b3959a839a5ff131bcbad5e1967ba2
-Priority: optional
-Homepage: https://github.com/cli/cli
-Description: GitHub’s official command line tool.
-License: MIT
-
 Package: rustdesk
 Version: 1.4.6
 Architecture: amd64
@@ -322,6 +306,23 @@ Size: 18319436
 MD5sum: f89545dc48e45100dc960e42fb46b6eb
 SHA1: be10f6d31d9f4648532b3509d638383cbd3250e8
 SHA256: d61eef3d932e77c4a93f4bf77975090532aa41cd76516f22cd601589310c2f68
+Section: Network
+Priority: optional
+Homepage: http://www.tixati.com
+Description: Tixati P2P Client
+ Tixati P2P Client
+
+Package: tixati
+Version: 3.45-1
+Architecture: amd64
+Maintainer: Tixati-support <support@tixati.com>
+Installed-Size: 35000
+Depends: libc6 (>= 2.17), libgtk-3-0 (>= 3.6.0) | libgtk-3-0t64 (>= 3.6.0), zlib1g (>= 1:1.1.4)
+Filename: pool/main/t/tixati/tixati_3.45-1_amd64.deb
+Size: 19016804
+MD5sum: fa3eaeb893e0c85f625ddd1bf8e143a7
+SHA1: 82ca58d0b53c5aa2633e79fe32fbc06ee62d53ae
+SHA256: 16a02ddcf59dbf2ccb10185de32288cb0c6646c620f1bb71e20e519c3a1910a9
 Section: Network
 Priority: optional
 Homepage: http://www.tixati.com
