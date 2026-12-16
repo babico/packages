@@ -94,6 +94,22 @@ Homepage: https://github.com/cli/cli
 Description: GitHub’s official command line tool.
 License: MIT
 
+Package: gh
+Version: 2.108.0
+Architecture: arm64
+Maintainer: GitHub
+Installed-Size: 38269
+Depends: git
+Filename: pool/main/g/gh/gh_2.108.0_linux_arm64.deb
+Size: 13929354
+MD5sum: 8c075476b05595b19d78051c86b3d0bf
+SHA1: 59f47029f86b5addd0adb2df2cd620eb41697bb0
+SHA256: dc79baf37de1cd59e48ea51176ab2e2f86822da14fc1f7aec7a9c5f6792843ac
+Priority: optional
+Homepage: https://github.com/cli/cli
+Description: GitHub’s official command line tool.
+License: MIT
+
 Package: rustdesk
 Version: 1.4.6
 Architecture: arm64

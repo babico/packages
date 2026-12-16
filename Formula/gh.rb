@@ -5,15 +5,15 @@ class Gh < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_macOS_arm64.zip"
-      sha256 "91e143fc21df77ec3130b7e68711f71075dd6aae330296f25fc8819a2f574fbe"
+      url "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_arm64.zip"
+      sha256 "1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509"
     end
     on_intel do
-      url "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_macOS_amd64.zip"
-      sha256 "fdaeb8bc75e2af94ef5beb57723c9d7521e546070479dffa370f98de95f006be"
+      url "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_macOS_amd64.zip"
+      sha256 "6cbee34b495083414c5d24539741b1cd0628ac96f8ee1007ca205f1a4a3f50c4"
     end
 
-    version "2.107.0"
+    version "2.108.0"
 
     def install
       system "unzip", "-q", pkgfiles.first
@@ -23,15 +23,15 @@ class Gh < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_armv6.deb"
-      sha256 "d52be457e21092162d307e4ea91c6eb4bed85b50e6a6d1bd7fc56e94b3fd4bc6"
+      url "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_armv6.deb"
+      sha256 "5260581d82409079b77fbd6dfb16e31566f57079fc7959cd0be27e915d2f357e"
     end
     on_intel do
-      url "https://github.com/cli/cli/releases/download/v2.107.0/gh_2.107.0_linux_amd64.deb"
-      sha256 "eef63efde703127117947baa68b4b21d29b3959a839a5ff131bcbad5e1967ba2"
+      url "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.deb"
+      sha256 "76a64c047e63e296c7dc193ec56918dd852b6da8f1dbeeab5e60eb1faed01b7f"
     end
 
-    version "2.107.0"
+    version "2.108.0"
 
     def install
       system "dpkg", "-x", pkgfiles.first, "."
