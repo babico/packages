@@ -5,9 +5,9 @@ class Tixati < Formula
 
   disable! if OS.mac?
 
-  url "https://download.tixati.com/tixati_3.45-1_amd64.deb"
-  sha256 "16a02ddcf59dbf2ccb10185de32288cb0c6646c620f1bb71e20e519c3a1910a9"
-  version "3.45"
+  url "https://download.tixati.com/tixati_3.46-1_amd64.deb"
+  sha256 "ca04295a4162d45893db71ae9c980817d09a425730bd84b88bfc471e7c466654"
+  version "3.46"
 
   def install
     system "dpkg", "-x", pkgfiles.first, "."

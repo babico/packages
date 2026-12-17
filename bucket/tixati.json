@@ -1,17 +1,17 @@
 {
-    "version": "3.45",
+    "version": "3.46",
     "description": "Feature-rich BitTorrent client",
     "homepage": "https://tixati.com",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://download.tixati.com/tixati-3.45-1.win64-install.exe",
-            "hash": "3310145cc8181e1e7a3179fcec8d93787fc5a9b53be5cdad5c5eb3803472d316"
+            "url": "https://download.tixati.com/tixati-3.46-1.win64-install.exe",
+            "hash": "094a4e91cb1711a1e8518a6fab309be5eef2de7a3b77bb67e153427ba90c61a6"
         }
     },
     "installer": {
         "script": [
-            "$process = Start-Process -FilePath \"$dir\\tixati-3.45-1.win64-install.exe\" -ArgumentList @('/VERYSILENT', '/NORESTART') -Wait -PassThru",
+            "$process = Start-Process -FilePath \"$dir\\tixati-3.46-1.win64-install.exe\" -ArgumentList @('/VERYSILENT', '/NORESTART') -Wait -PassThru",
             "exit $process.ExitCode"
         ]
     },
