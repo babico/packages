@@ -27,5 +27,3090 @@
         "name": "ChatGPT-arm64.msix"
       }
     ]
+  },
+  {
+    "version": "26.1212.42035",
+    "released_at": "2026-12-16T07:37:33Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.42035_amd64.deb",
+        "name": "chatgpt_26.1212.42035_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.42035_arm64.deb",
+        "name": "chatgpt_26.1212.42035_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1212.42035.zip",
+        "name": "ChatGPT-darwin-arm64-26.1212.42035.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1212.42035.zip",
+        "name": "ChatGPT-darwin-x64-26.1212.42035.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1212.41730",
+    "released_at": "2026-12-16T03:04:42Z",
+    "added_at": "2026-12-18T16:09:09Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.41730_amd64.deb",
+        "name": "chatgpt_26.1212.41730_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.41730_arm64.deb",
+        "name": "chatgpt_26.1212.41730_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1212.41730.zip",
+        "name": "ChatGPT-darwin-arm64-26.1212.41730.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1212.41730.zip",
+        "name": "ChatGPT-darwin-x64-26.1212.41730.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1212.41233",
+    "released_at": "2026-12-16T00:01:34Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.41233_amd64.deb",
+        "name": "chatgpt_26.1212.41233_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.41233_arm64.deb",
+        "name": "chatgpt_26.1212.41233_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1212.41233.zip",
+        "name": "ChatGPT-darwin-arm64-26.1212.41233.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1212.41233.zip",
+        "name": "ChatGPT-darwin-x64-26.1212.41233.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1212.32238",
+    "released_at": "2026-12-15T08:30:37Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.32238_amd64.deb",
+        "name": "chatgpt_26.1212.32238_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1212.32238_arm64.deb",
+        "name": "chatgpt_26.1212.32238_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1212.32238.zip",
+        "name": "ChatGPT-darwin-arm64-26.1212.32238.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1212.32238.zip",
+        "name": "ChatGPT-darwin-x64-26.1212.32238.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1209.41427",
+    "released_at": "2026-12-13T00:29:18Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.41427_amd64.deb",
+        "name": "chatgpt_26.1209.41427_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.41427_arm64.deb",
+        "name": "chatgpt_26.1209.41427_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.41427.zip",
+        "name": "ChatGPT-darwin-arm64-26.1209.41427.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1209.41427.zip",
+        "name": "ChatGPT-darwin-x64-26.1209.41427.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1209.32027",
+    "released_at": "2026-12-12T06:57:22Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.32027_amd64.deb",
+        "name": "chatgpt_26.1209.32027_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.32027_arm64.deb",
+        "name": "chatgpt_26.1209.32027_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.32027.zip",
+        "name": "ChatGPT-darwin-arm64-26.1209.32027.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1209.32027.zip",
+        "name": "ChatGPT-darwin-x64-26.1209.32027.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1209.21633",
+    "released_at": "2026-12-11T01:23:32Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.21633_amd64.deb",
+        "name": "chatgpt_26.1209.21633_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1209.21633_arm64.deb",
+        "name": "chatgpt_26.1209.21633_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1209.21633.zip",
+        "name": "ChatGPT-darwin-arm64-26.1209.21633.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1209.21633.zip",
+        "name": "ChatGPT-darwin-x64-26.1209.21633.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1204.51411",
+    "released_at": "2026-12-09T03:27:39Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1204.51411_amd64.deb",
+        "name": "chatgpt_26.1204.51411_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1204.51411_arm64.deb",
+        "name": "chatgpt_26.1204.51411_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1204.51411.zip",
+        "name": "ChatGPT-darwin-arm64-26.1204.51411.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1204.51411.zip",
+        "name": "ChatGPT-darwin-x64-26.1204.51411.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1201.41126",
+    "released_at": "2026-12-04T23:24:35Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1201.41126_amd64.deb",
+        "name": "chatgpt_26.1201.41126_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1201.41126_arm64.deb",
+        "name": "chatgpt_26.1201.41126_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1201.41126.zip",
+        "name": "ChatGPT-darwin-arm64-26.1201.41126.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1201.41126.zip",
+        "name": "ChatGPT-darwin-x64-26.1201.41126.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1123.101703",
+    "released_at": "2026-12-03T02:37:07Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_amd64.deb",
+        "name": "chatgpt_26.1123.101703_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.101703_arm64.deb",
+        "name": "chatgpt_26.1123.101703_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1123.101703.zip",
+        "name": "ChatGPT-darwin-arm64-26.1123.101703.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1123.101703.zip",
+        "name": "ChatGPT-darwin-x64-26.1123.101703.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1123.92249",
+    "released_at": "2026-12-02T10:29:22Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.92249_amd64.deb",
+        "name": "chatgpt_26.1123.92249_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.92249_arm64.deb",
+        "name": "chatgpt_26.1123.92249_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1123.92249.zip",
+        "name": "ChatGPT-darwin-arm64-26.1123.92249.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1123.92249.zip",
+        "name": "ChatGPT-darwin-x64-26.1123.92249.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1123.91003",
+    "released_at": "2026-12-02T01:10:52Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.91003_amd64.deb",
+        "name": "chatgpt_26.1123.91003_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1123.91003_arm64.deb",
+        "name": "chatgpt_26.1123.91003_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1123.91003.zip",
+        "name": "ChatGPT-darwin-arm64-26.1123.91003.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1123.91003.zip",
+        "name": "ChatGPT-darwin-x64-26.1123.91003.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1120.50957",
+    "released_at": "2026-11-24T20:56:00Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1120.50957_amd64.deb",
+        "name": "chatgpt_26.1120.50957_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1120.50957_arm64.deb",
+        "name": "chatgpt_26.1120.50957_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1120.50957.zip",
+        "name": "ChatGPT-darwin-arm64-26.1120.50957.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1120.50957.zip",
+        "name": "ChatGPT-darwin-x64-26.1120.50957.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1120.41243",
+    "released_at": "2026-11-24T00:36:29Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1120.41243_amd64.deb",
+        "name": "chatgpt_26.1120.41243_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1120.41243_arm64.deb",
+        "name": "chatgpt_26.1120.41243_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1120.41243.zip",
+        "name": "ChatGPT-darwin-arm64-26.1120.41243.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1120.41243.zip",
+        "name": "ChatGPT-darwin-x64-26.1120.41243.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1117.41037",
+    "released_at": "2026-11-20T22:49:51Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1117.41037_amd64.deb",
+        "name": "chatgpt_26.1117.41037_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1117.41037_arm64.deb",
+        "name": "chatgpt_26.1117.41037_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1117.41037.zip",
+        "name": "ChatGPT-darwin-arm64-26.1117.41037.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1117.41037.zip",
+        "name": "ChatGPT-darwin-x64-26.1117.41037.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1117.31558",
+    "released_at": "2026-11-20T01:45:47Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1117.31558_amd64.deb",
+        "name": "chatgpt_26.1117.31558_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1117.31558_arm64.deb",
+        "name": "chatgpt_26.1117.31558_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1117.31558.zip",
+        "name": "ChatGPT-darwin-arm64-26.1117.31558.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1117.31558.zip",
+        "name": "ChatGPT-darwin-x64-26.1117.31558.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1111.71704",
+    "released_at": "2026-11-18T22:10:31Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1111.71704_amd64.deb",
+        "name": "chatgpt_26.1111.71704_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1111.71704_arm64.deb",
+        "name": "chatgpt_26.1111.71704_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1111.71704.zip",
+        "name": "ChatGPT-darwin-arm64-26.1111.71704.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1111.71704.zip",
+        "name": "ChatGPT-darwin-x64-26.1111.71704.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1111.71025",
+    "released_at": "2026-11-17T22:00:30Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1111.71025_amd64.deb",
+        "name": "chatgpt_26.1111.71025_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1111.71025_arm64.deb",
+        "name": "chatgpt_26.1111.71025_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1111.71025.zip",
+        "name": "ChatGPT-darwin-arm64-26.1111.71025.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1111.71025.zip",
+        "name": "ChatGPT-darwin-x64-26.1111.71025.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1111.21308",
+    "released_at": "2026-11-13T01:36:10Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1111.21308_amd64.deb",
+        "name": "chatgpt_26.1111.21308_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1111.21308_arm64.deb",
+        "name": "chatgpt_26.1111.21308_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1111.21308.zip",
+        "name": "ChatGPT-darwin-arm64-26.1111.21308.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1111.21308.zip",
+        "name": "ChatGPT-darwin-x64-26.1111.21308.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1106.51428",
+    "released_at": "2026-11-11T01:23:23Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1106.51428_amd64.deb",
+        "name": "chatgpt_26.1106.51428_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1106.51428_arm64.deb",
+        "name": "chatgpt_26.1106.51428_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1106.51428.zip",
+        "name": "ChatGPT-darwin-arm64-26.1106.51428.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1106.51428.zip",
+        "name": "ChatGPT-darwin-x64-26.1106.51428.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1103.60933",
+    "released_at": "2026-11-08T18:34:57Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1103.60933_amd64.deb",
+        "name": "chatgpt_26.1103.60933_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1103.60933_arm64.deb",
+        "name": "chatgpt_26.1103.60933_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1103.60933.zip",
+        "name": "ChatGPT-darwin-arm64-26.1103.60933.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1103.60933.zip",
+        "name": "ChatGPT-darwin-x64-26.1103.60933.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1103.32239",
+    "released_at": "2026-11-06T18:15:24Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1103.32239_amd64.deb",
+        "name": "chatgpt_26.1103.32239_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1103.32239_arm64.deb",
+        "name": "chatgpt_26.1103.32239_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1103.32239.zip",
+        "name": "ChatGPT-darwin-arm64-26.1103.32239.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1103.32239.zip",
+        "name": "ChatGPT-darwin-x64-26.1103.32239.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1103.31037",
+    "released_at": "2026-11-05T21:22:37Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1103.31037_amd64.deb",
+        "name": "chatgpt_26.1103.31037_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1103.31037_arm64.deb",
+        "name": "chatgpt_26.1103.31037_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1103.31037.zip",
+        "name": "ChatGPT-darwin-arm64-26.1103.31037.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1103.31037.zip",
+        "name": "ChatGPT-darwin-x64-26.1103.31037.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1029.61003",
+    "released_at": "2026-11-03T20:38:00Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1029.61003_amd64.deb",
+        "name": "chatgpt_26.1029.61003_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1029.61003_arm64.deb",
+        "name": "chatgpt_26.1029.61003_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1029.61003.zip",
+        "name": "ChatGPT-darwin-arm64-26.1029.61003.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1029.61003.zip",
+        "name": "ChatGPT-darwin-x64-26.1029.61003.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1027.51404",
+    "released_at": "2026-10-31T23:44:46Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1027.51404_amd64.deb",
+        "name": "chatgpt_26.1027.51404_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1027.51404_arm64.deb",
+        "name": "chatgpt_26.1027.51404_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1027.51404.zip",
+        "name": "ChatGPT-darwin-arm64-26.1027.51404.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1027.51404.zip",
+        "name": "ChatGPT-darwin-x64-26.1027.51404.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1027.30824",
+    "released_at": "2026-10-29T18:03:23Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1027.30824_amd64.deb",
+        "name": "chatgpt_26.1027.30824_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1027.30824_arm64.deb",
+        "name": "chatgpt_26.1027.30824_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1027.30824.zip",
+        "name": "ChatGPT-darwin-arm64-26.1027.30824.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1027.30824.zip",
+        "name": "ChatGPT-darwin-x64-26.1027.30824.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1023.51421",
+    "released_at": "2026-10-28T00:26:34Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1023.51421_amd64.deb",
+        "name": "chatgpt_26.1023.51421_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1023.51421_arm64.deb",
+        "name": "chatgpt_26.1023.51421_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1023.51421.zip",
+        "name": "ChatGPT-darwin-arm64-26.1023.51421.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1023.51421.zip",
+        "name": "ChatGPT-darwin-x64-26.1023.51421.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1023.50603",
+    "released_at": "2026-10-27T15:50:39Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1023.50603_amd64.deb",
+        "name": "chatgpt_26.1023.50603_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1023.50603_arm64.deb",
+        "name": "chatgpt_26.1023.50603_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1023.50603.zip",
+        "name": "ChatGPT-darwin-arm64-26.1023.50603.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1023.50603.zip",
+        "name": "ChatGPT-darwin-x64-26.1023.50603.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1021.22027",
+    "released_at": "2026-10-23T19:25:49Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1021.22027_amd64.deb",
+        "name": "chatgpt_26.1021.22027_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1021.22027_arm64.deb",
+        "name": "chatgpt_26.1021.22027_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1021.22027.zip",
+        "name": "ChatGPT-darwin-arm64-26.1021.22027.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1021.22027.zip",
+        "name": "ChatGPT-darwin-x64-26.1021.22027.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1016.61520",
+    "released_at": "2026-10-22T01:16:36Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1016.61520_amd64.deb",
+        "name": "chatgpt_26.1016.61520_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1016.61520_arm64.deb",
+        "name": "chatgpt_26.1016.61520_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1016.61520.zip",
+        "name": "ChatGPT-darwin-arm64-26.1016.61520.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1016.61520.zip",
+        "name": "ChatGPT-darwin-x64-26.1016.61520.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1016.51333",
+    "released_at": "2026-10-21T02:19:57Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1016.51333_amd64.deb",
+        "name": "chatgpt_26.1016.51333_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1016.51333_arm64.deb",
+        "name": "chatgpt_26.1016.51333_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1016.51333.zip",
+        "name": "ChatGPT-darwin-arm64-26.1016.51333.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1016.51333.zip",
+        "name": "ChatGPT-darwin-x64-26.1016.51333.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1013.40934",
+    "released_at": "2026-10-16T22:31:13Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1013.40934_amd64.deb",
+        "name": "chatgpt_26.1013.40934_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1013.40934_arm64.deb",
+        "name": "chatgpt_26.1013.40934_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1013.40934.zip",
+        "name": "ChatGPT-darwin-arm64-26.1013.40934.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1013.40934.zip",
+        "name": "ChatGPT-darwin-x64-26.1013.40934.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1013.31256",
+    "released_at": "2026-10-15T23:15:44Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1013.31256_amd64.deb",
+        "name": "chatgpt_26.1013.31256_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1013.31256_arm64.deb",
+        "name": "chatgpt_26.1013.31256_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1013.31256.zip",
+        "name": "ChatGPT-darwin-arm64-26.1013.31256.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1013.31256.zip",
+        "name": "ChatGPT-darwin-x64-26.1013.31256.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1007.71326",
+    "released_at": "2026-10-14T00:51:05Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1007.71326_amd64.deb",
+        "name": "chatgpt_26.1007.71326_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1007.71326_arm64.deb",
+        "name": "chatgpt_26.1007.71326_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1007.71326.zip",
+        "name": "ChatGPT-darwin-arm64-26.1007.71326.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1007.71326.zip",
+        "name": "ChatGPT-darwin-x64-26.1007.71326.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1007.21434",
+    "released_at": "2026-10-09T00:55:13Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1007.21434_amd64.deb",
+        "name": "chatgpt_26.1007.21434_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1007.21434_arm64.deb",
+        "name": "chatgpt_26.1007.21434_arm64.deb"
+      }
+    ]
+  },
+  {
+    "version": "26.1002.52244",
+    "released_at": "2026-10-07T07:35:20Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1002.52244_amd64.deb",
+        "name": "chatgpt_26.1002.52244_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1002.52244_arm64.deb",
+        "name": "chatgpt_26.1002.52244_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1002.52244.zip",
+        "name": "ChatGPT-darwin-arm64-26.1002.52244.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1002.52244.zip",
+        "name": "ChatGPT-darwin-x64-26.1002.52244.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.1002.51308",
+    "released_at": "2026-10-06T22:24:22Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1002.51308_amd64.deb",
+        "name": "chatgpt_26.1002.51308_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.1002.51308_arm64.deb",
+        "name": "chatgpt_26.1002.51308_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.1002.51308.zip",
+        "name": "ChatGPT-darwin-x64-26.1002.51308.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.930.61225",
+    "released_at": "2026-10-06T00:25:26Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.61225_amd64.deb",
+        "name": "chatgpt_26.930.61225_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.61225_arm64.deb",
+        "name": "chatgpt_26.930.61225_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.930.61225.zip",
+        "name": "ChatGPT-darwin-arm64-26.930.61225.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.930.61225.zip",
+        "name": "ChatGPT-darwin-x64-26.930.61225.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.930.51102",
+    "released_at": "2026-10-04T21:02:53Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.51102_amd64.deb",
+        "name": "chatgpt_26.930.51102_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.51102_arm64.deb",
+        "name": "chatgpt_26.930.51102_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.930.51102.zip",
+        "name": "ChatGPT-darwin-arm64-26.930.51102.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.930.51102.zip",
+        "name": "ChatGPT-darwin-x64-26.930.51102.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.930.41038",
+    "released_at": "2026-10-03T21:52:10Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.41038_amd64.deb",
+        "name": "chatgpt_26.930.41038_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.41038_arm64.deb",
+        "name": "chatgpt_26.930.41038_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.930.41038.zip",
+        "name": "ChatGPT-darwin-arm64-26.930.41038.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.930.41038.zip",
+        "name": "ChatGPT-darwin-x64-26.930.41038.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.930.31730",
+    "released_at": "2026-10-03T02:57:05Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.31730_amd64.deb",
+        "name": "chatgpt_26.930.31730_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.31730_arm64.deb",
+        "name": "chatgpt_26.930.31730_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.930.31730.zip",
+        "name": "ChatGPT-darwin-arm64-26.930.31730.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.930.31730.zip",
+        "name": "ChatGPT-darwin-x64-26.930.31730.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.930.21537",
+    "released_at": "2026-10-02T04:10:29Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.21537_amd64.deb",
+        "name": "chatgpt_26.930.21537_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.930.21537_arm64.deb",
+        "name": "chatgpt_26.930.21537_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.930.21537.zip",
+        "name": "ChatGPT-darwin-arm64-26.930.21537.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.930.21537.zip",
+        "name": "ChatGPT-darwin-x64-26.930.21537.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.928.40906",
+    "released_at": "2026-10-01T19:23:38Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.928.40906_amd64.deb",
+        "name": "chatgpt_26.928.40906_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.928.40906_arm64.deb",
+        "name": "chatgpt_26.928.40906_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.928.40906.zip",
+        "name": "ChatGPT-darwin-arm64-26.928.40906.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.928.40906.zip",
+        "name": "ChatGPT-darwin-x64-26.928.40906.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.928.31416",
+    "released_at": "2026-09-30T23:55:52Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.928.31416_amd64.deb",
+        "name": "chatgpt_26.928.31416_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.928.31416_arm64.deb",
+        "name": "chatgpt_26.928.31416_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.928.31416.zip",
+        "name": "ChatGPT-darwin-arm64-26.928.31416.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.928.31416.zip",
+        "name": "ChatGPT-darwin-x64-26.928.31416.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.928.21956",
+    "released_at": "2026-09-30T05:42:08Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.928.21956_amd64.deb",
+        "name": "chatgpt_26.928.21956_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.928.21956_arm64.deb",
+        "name": "chatgpt_26.928.21956_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.928.21956.zip",
+        "name": "ChatGPT-darwin-arm64-26.928.21956.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.928.21956.zip",
+        "name": "ChatGPT-darwin-x64-26.928.21956.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.928.20755",
+    "released_at": "2026-09-29T16:54:17Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.928.20755_amd64.deb",
+        "name": "chatgpt_26.928.20755_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.928.20755_arm64.deb",
+        "name": "chatgpt_26.928.20755_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.928.20755.zip",
+        "name": "ChatGPT-darwin-arm64-26.928.20755.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.928.20755.zip",
+        "name": "ChatGPT-darwin-x64-26.928.20755.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.924.51851",
+    "released_at": "2026-09-29T05:00:59Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.924.51851_amd64.deb",
+        "name": "chatgpt_26.924.51851_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.924.51851_arm64.deb",
+        "name": "chatgpt_26.924.51851_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.924.51851.zip",
+        "name": "ChatGPT-darwin-arm64-26.924.51851.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.924.51851.zip",
+        "name": "ChatGPT-darwin-x64-26.924.51851.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.924.50649",
+    "released_at": "2026-09-28T17:09:40Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.924.50649_amd64.deb",
+        "name": "chatgpt_26.924.50649_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.924.50649_arm64.deb",
+        "name": "chatgpt_26.924.50649_arm64.deb"
+      }
+    ]
+  },
+  {
+    "version": "26.924.22138",
+    "released_at": "2026-09-26T07:16:16Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.924.22138_amd64.deb",
+        "name": "chatgpt_26.924.22138_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.924.22138_arm64.deb",
+        "name": "chatgpt_26.924.22138_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.924.22138.zip",
+        "name": "ChatGPT-darwin-arm64-26.924.22138.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.924.22138.zip",
+        "name": "ChatGPT-darwin-x64-26.924.22138.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.924.20706",
+    "released_at": "2026-09-25T18:12:54Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.924.20706_amd64.deb",
+        "name": "chatgpt_26.924.20706_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.924.20706_arm64.deb",
+        "name": "chatgpt_26.924.20706_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.924.20706.zip",
+        "name": "ChatGPT-darwin-arm64-26.924.20706.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.924.20706.zip",
+        "name": "ChatGPT-darwin-x64-26.924.20706.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.917.71314",
+    "released_at": "2026-09-23T23:40:00Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.917.71314_amd64.deb",
+        "name": "chatgpt_26.917.71314_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.917.71314_arm64.deb",
+        "name": "chatgpt_26.917.71314_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.917.71314.zip",
+        "name": "ChatGPT-darwin-arm64-26.917.71314.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.917.71314.zip",
+        "name": "ChatGPT-darwin-x64-26.917.71314.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.917.62051",
+    "released_at": "2026-09-23T07:37:46Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.917.62051_amd64.deb",
+        "name": "chatgpt_26.917.62051_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.917.62051_arm64.deb",
+        "name": "chatgpt_26.917.62051_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.917.62051.zip",
+        "name": "ChatGPT-darwin-arm64-26.917.62051.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.917.62051.zip",
+        "name": "ChatGPT-darwin-x64-26.917.62051.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.917.61114",
+    "released_at": "2026-09-22T23:38:16Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.917.61114_amd64.deb",
+        "name": "chatgpt_26.917.61114_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.917.61114_arm64.deb",
+        "name": "chatgpt_26.917.61114_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.917.61114.zip",
+        "name": "ChatGPT-darwin-arm64-26.917.61114.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.917.61114.zip",
+        "name": "ChatGPT-darwin-x64-26.917.61114.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.917.51856",
+    "released_at": "2026-09-22T17:20:21Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.917.51856_amd64.deb",
+        "name": "chatgpt_26.917.51856_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.917.51856_arm64.deb",
+        "name": "chatgpt_26.917.51856_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.917.51856.zip",
+        "name": "ChatGPT-darwin-arm64-26.917.51856.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.917.51856.zip",
+        "name": "ChatGPT-darwin-x64-26.917.51856.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.915.31945",
+    "released_at": "2026-09-18T12:18:24Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.915.31945_amd64.deb",
+        "name": "chatgpt_26.915.31945_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.915.31945_arm64.deb",
+        "name": "chatgpt_26.915.31945_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.915.31945.zip",
+        "name": "ChatGPT-darwin-arm64-26.915.31945.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.915.31945.zip",
+        "name": "ChatGPT-darwin-x64-26.915.31945.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.915.31029",
+    "released_at": "2026-09-17T22:23:38Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.915.31029_amd64.deb",
+        "name": "chatgpt_26.915.31029_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.915.31029_arm64.deb",
+        "name": "chatgpt_26.915.31029_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.915.31029.zip",
+        "name": "ChatGPT-darwin-arm64-26.915.31029.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.915.31029.zip",
+        "name": "ChatGPT-darwin-x64-26.915.31029.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.911.61220",
+    "released_at": "2026-09-16T21:21:35Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.911.61220_amd64.deb",
+        "name": "chatgpt_26.911.61220_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.911.61220_arm64.deb",
+        "name": "chatgpt_26.911.61220_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.911.61220.zip",
+        "name": "ChatGPT-darwin-arm64-26.911.61220.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.911.61220.zip",
+        "name": "ChatGPT-darwin-x64-26.911.61220.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.908.70816",
+    "released_at": "2026-09-14T19:37:19Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.908.70816_amd64.deb",
+        "name": "chatgpt_26.908.70816_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.908.70816_arm64.deb",
+        "name": "chatgpt_26.908.70816_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.908.70816.zip",
+        "name": "ChatGPT-darwin-arm64-26.908.70816.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.908.70816.zip",
+        "name": "ChatGPT-darwin-x64-26.908.70816.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.908.61612",
+    "released_at": "2026-09-14T14:16:29Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.908.61612_amd64.deb",
+        "name": "chatgpt_26.908.61612_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.908.61612_arm64.deb",
+        "name": "chatgpt_26.908.61612_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.908.61612.zip",
+        "name": "ChatGPT-darwin-arm64-26.908.61612.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.908.61612.zip",
+        "name": "ChatGPT-darwin-x64-26.908.61612.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.908.40834",
+    "released_at": "2026-09-11T18:25:51Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.908.40834_amd64.deb",
+        "name": "chatgpt_26.908.40834_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.908.40834_arm64.deb",
+        "name": "chatgpt_26.908.40834_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.908.40834.zip",
+        "name": "ChatGPT-darwin-arm64-26.908.40834.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.908.40834.zip",
+        "name": "ChatGPT-darwin-x64-26.908.40834.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.908.31748",
+    "released_at": "2026-09-11T03:35:12Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.908.31748_amd64.deb",
+        "name": "chatgpt_26.908.31748_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.908.31748_arm64.deb",
+        "name": "chatgpt_26.908.31748_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.908.31748.zip",
+        "name": "ChatGPT-darwin-arm64-26.908.31748.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.908.31748.zip",
+        "name": "ChatGPT-darwin-x64-26.908.31748.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.903.71938",
+    "released_at": "2026-09-10T05:45:47Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.903.71938_amd64.deb",
+        "name": "chatgpt_26.903.71938_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.903.71938_arm64.deb",
+        "name": "chatgpt_26.903.71938_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.903.71938.zip",
+        "name": "ChatGPT-darwin-arm64-26.903.71938.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.903.71938.zip",
+        "name": "ChatGPT-darwin-x64-26.903.71938.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.903.61454",
+    "released_at": "2026-09-09T01:09:19Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.903.61454_amd64.deb",
+        "name": "chatgpt_26.903.61454_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.903.61454_arm64.deb",
+        "name": "chatgpt_26.903.61454_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.903.61454.zip",
+        "name": "ChatGPT-darwin-arm64-26.903.61454.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.903.61454.zip",
+        "name": "ChatGPT-darwin-x64-26.903.61454.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.901.51231",
+    "released_at": "2026-09-05T22:34:23Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.51231_amd64.deb",
+        "name": "chatgpt_26.901.51231_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.51231_arm64.deb",
+        "name": "chatgpt_26.901.51231_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.901.51231.zip",
+        "name": "ChatGPT-darwin-arm64-26.901.51231.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.901.51231.zip",
+        "name": "ChatGPT-darwin-x64-26.901.51231.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.901.41600",
+    "released_at": "2026-09-05T02:15:01Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.41600_amd64.deb",
+        "name": "chatgpt_26.901.41600_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.41600_arm64.deb",
+        "name": "chatgpt_26.901.41600_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.901.41600.zip",
+        "name": "ChatGPT-darwin-arm64-26.901.41600.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.901.41600.zip",
+        "name": "ChatGPT-darwin-x64-26.901.41600.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.901.41123",
+    "released_at": "2026-09-04T20:28:18Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.41123_amd64.deb",
+        "name": "chatgpt_26.901.41123_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.41123_arm64.deb",
+        "name": "chatgpt_26.901.41123_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.901.41123.zip",
+        "name": "ChatGPT-darwin-arm64-26.901.41123.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.901.41123.zip",
+        "name": "ChatGPT-darwin-x64-26.901.41123.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.901.31953",
+    "released_at": "2026-09-04T05:06:57Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.31953_amd64.deb",
+        "name": "chatgpt_26.901.31953_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.31953_arm64.deb",
+        "name": "chatgpt_26.901.31953_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.901.31953.zip",
+        "name": "ChatGPT-darwin-arm64-26.901.31953.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.901.31953.zip",
+        "name": "ChatGPT-darwin-x64-26.901.31953.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.901.20858",
+    "released_at": "2026-09-02T17:53:00Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.20858_amd64.deb",
+        "name": "chatgpt_26.901.20858_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.901.20858_arm64.deb",
+        "name": "chatgpt_26.901.20858_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.901.20858.zip",
+        "name": "ChatGPT-darwin-arm64-26.901.20858.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.901.20858.zip",
+        "name": "ChatGPT-darwin-x64-26.901.20858.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.831.21537",
+    "released_at": "2026-09-02T01:59:05Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.831.21537_amd64.deb",
+        "name": "chatgpt_26.831.21537_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.831.21537_arm64.deb",
+        "name": "chatgpt_26.831.21537_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.831.21537.zip",
+        "name": "ChatGPT-darwin-arm64-26.831.21537.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.831.21537.zip",
+        "name": "ChatGPT-darwin-x64-26.831.21537.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.831.20005",
+    "released_at": "2026-09-01T13:36:45Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.831.20005_amd64.deb",
+        "name": "chatgpt_26.831.20005_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.831.20005_arm64.deb",
+        "name": "chatgpt_26.831.20005_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.831.20005.zip",
+        "name": "ChatGPT-darwin-arm64-26.831.20005.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.831.20005.zip",
+        "name": "ChatGPT-darwin-x64-26.831.20005.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.825.51511",
+    "released_at": "2026-08-30T01:06:53Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.825.51511_amd64.deb",
+        "name": "chatgpt_26.825.51511_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.825.51511_arm64.deb",
+        "name": "chatgpt_26.825.51511_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.825.51511.zip",
+        "name": "ChatGPT-darwin-arm64-26.825.51511.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.825.51511.zip",
+        "name": "ChatGPT-darwin-x64-26.825.51511.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.825.41651",
+    "released_at": "2026-08-29T03:38:27Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.825.41651_amd64.deb",
+        "name": "chatgpt_26.825.41651_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.825.41651_arm64.deb",
+        "name": "chatgpt_26.825.41651_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.825.41651.zip",
+        "name": "ChatGPT-darwin-arm64-26.825.41651.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.825.41651.zip",
+        "name": "ChatGPT-darwin-x64-26.825.41651.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.825.32147",
+    "released_at": "2026-08-28T06:57:35Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.825.32147_amd64.deb",
+        "name": "chatgpt_26.825.32147_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.825.32147_arm64.deb",
+        "name": "chatgpt_26.825.32147_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.825.32147.zip",
+        "name": "ChatGPT-darwin-arm64-26.825.32147.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.825.32147.zip",
+        "name": "ChatGPT-darwin-x64-26.825.32147.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.825.31414",
+    "released_at": "2026-08-27T23:23:32Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.825.31414_amd64.deb",
+        "name": "chatgpt_26.825.31414_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.825.31414_arm64.deb",
+        "name": "chatgpt_26.825.31414_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.825.31414.zip",
+        "name": "ChatGPT-darwin-arm64-26.825.31414.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.825.31414.zip",
+        "name": "ChatGPT-darwin-x64-26.825.31414.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.820.80927",
+    "released_at": "2026-08-27T19:21:59Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.820.80927_amd64.deb",
+        "name": "chatgpt_26.820.80927_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.820.80927_arm64.deb",
+        "name": "chatgpt_26.820.80927_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.820.80927.zip",
+        "name": "ChatGPT-darwin-arm64-26.820.80927.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.820.80927.zip",
+        "name": "ChatGPT-darwin-x64-26.820.80927.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.820.71523",
+    "released_at": "2026-08-27T01:26:51Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.820.71523_amd64.deb",
+        "name": "chatgpt_26.820.71523_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.820.71523_arm64.deb",
+        "name": "chatgpt_26.820.71523_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.820.71523.zip",
+        "name": "ChatGPT-darwin-arm64-26.820.71523.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.820.71523.zip",
+        "name": "ChatGPT-darwin-x64-26.820.71523.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.820.60940",
+    "released_at": "2026-08-25T18:39:19Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.820.60940_amd64.deb",
+        "name": "chatgpt_26.820.60940_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.820.60940_arm64.deb",
+        "name": "chatgpt_26.820.60940_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.820.60940.zip",
+        "name": "ChatGPT-darwin-arm64-26.820.60940.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.820.60940.zip",
+        "name": "ChatGPT-darwin-x64-26.820.60940.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.818.61809",
+    "released_at": "2026-08-24T05:41:27Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.61809_amd64.deb",
+        "name": "chatgpt_26.818.61809_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.61809_arm64.deb",
+        "name": "chatgpt_26.818.61809_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.818.61809.zip",
+        "name": "ChatGPT-darwin-arm64-26.818.61809.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.818.61809.zip",
+        "name": "ChatGPT-darwin-x64-26.818.61809.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.818.41705",
+    "released_at": "2026-08-22T06:12:34Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.41705_amd64.deb",
+        "name": "chatgpt_26.818.41705_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.41705_arm64.deb",
+        "name": "chatgpt_26.818.41705_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.818.41705.zip",
+        "name": "ChatGPT-darwin-arm64-26.818.41705.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.818.41705.zip",
+        "name": "ChatGPT-darwin-x64-26.818.41705.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.818.41509",
+    "released_at": "2026-08-21T23:57:43Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.41509_amd64.deb",
+        "name": "chatgpt_26.818.41509_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.41509_arm64.deb",
+        "name": "chatgpt_26.818.41509_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.818.41509.zip",
+        "name": "ChatGPT-darwin-arm64-26.818.41509.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.818.41509.zip",
+        "name": "ChatGPT-darwin-x64-26.818.41509.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.818.31338",
+    "released_at": "2026-08-20T22:21:28Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.31338_amd64.deb",
+        "name": "chatgpt_26.818.31338_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.31338_arm64.deb",
+        "name": "chatgpt_26.818.31338_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.818.31338.zip",
+        "name": "ChatGPT-darwin-arm64-26.818.31338.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.818.31338.zip",
+        "name": "ChatGPT-darwin-x64-26.818.31338.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.818.22352",
+    "released_at": "2026-08-20T14:55:14Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.22352_amd64.deb",
+        "name": "chatgpt_26.818.22352_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.22352_arm64.deb",
+        "name": "chatgpt_26.818.22352_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.818.22352.zip",
+        "name": "ChatGPT-darwin-arm64-26.818.22352.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.818.22352.zip",
+        "name": "ChatGPT-darwin-x64-26.818.22352.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.818.21641",
+    "released_at": "2026-08-20T02:49:18Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.21641_amd64.deb",
+        "name": "chatgpt_26.818.21641_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.818.21641_arm64.deb",
+        "name": "chatgpt_26.818.21641_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.818.21641.zip",
+        "name": "ChatGPT-darwin-arm64-26.818.21641.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.818.21641.zip",
+        "name": "ChatGPT-darwin-x64-26.818.21641.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.814.41957",
+    "released_at": "2026-08-18T15:42:26Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.814.41957_amd64.deb",
+        "name": "chatgpt_26.814.41957_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.814.41957_arm64.deb",
+        "name": "chatgpt_26.814.41957_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.814.41957.zip",
+        "name": "ChatGPT-darwin-arm64-26.814.41957.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.814.41957.zip",
+        "name": "ChatGPT-darwin-x64-26.814.41957.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.814.41407",
+    "released_at": "2026-08-17T23:59:31Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.814.41407_amd64.deb",
+        "name": "chatgpt_26.814.41407_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.814.41407_arm64.deb",
+        "name": "chatgpt_26.814.41407_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.814.41407.zip",
+        "name": "ChatGPT-darwin-arm64-26.814.41407.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.814.41407.zip",
+        "name": "ChatGPT-darwin-x64-26.814.41407.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.810.52044",
+    "released_at": "2026-08-15T05:29:18Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.810.52044_amd64.deb",
+        "name": "chatgpt_26.810.52044_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.810.52044_arm64.deb",
+        "name": "chatgpt_26.810.52044_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.810.52044.zip",
+        "name": "ChatGPT-darwin-arm64-26.810.52044.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.810.52044.zip",
+        "name": "ChatGPT-darwin-x64-26.810.52044.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.810.50856",
+    "released_at": "2026-08-14T18:23:11Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.810.50856_amd64.deb",
+        "name": "chatgpt_26.810.50856_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.810.50856_arm64.deb",
+        "name": "chatgpt_26.810.50856_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.810.50856.zip",
+        "name": "ChatGPT-darwin-arm64-26.810.50856.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.810.50856.zip",
+        "name": "ChatGPT-darwin-x64-26.810.50856.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.810.41047",
+    "released_at": "2026-08-13T20:11:10Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.810.41047_amd64.deb",
+        "name": "chatgpt_26.810.41047_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.810.41047_arm64.deb",
+        "name": "chatgpt_26.810.41047_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.810.41047.zip",
+        "name": "ChatGPT-darwin-arm64-26.810.41047.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.810.41047.zip",
+        "name": "ChatGPT-darwin-x64-26.810.41047.zip"
+      }
+    ]
+  },
+  {
+    "version": "26.803.81509",
+    "released_at": "2026-08-11T00:03:09Z",
+    "added_at": "2026-12-18T16:08:53Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "linux",
+        "cpu": "amd64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.803.81509_amd64.deb",
+        "name": "chatgpt_26.803.81509_amd64.deb"
+      },
+      {
+        "os": "linux",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/linux/deb/pool/main/c/chatgpt/chatgpt_26.803.81509_arm64.deb",
+        "name": "chatgpt_26.803.81509_arm64.deb"
+      },
+      {
+        "os": "macos",
+        "cpu": "arm64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.803.81509.zip",
+        "name": "ChatGPT-darwin-arm64-26.803.81509.zip"
+      },
+      {
+        "os": "macos",
+        "cpu": "x64",
+        "url": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-x64-26.803.81509.zip",
+        "name": "ChatGPT-darwin-x64-26.803.81509.zip"
+      }
+    ]
   }
 ]

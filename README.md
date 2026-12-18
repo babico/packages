@@ -15,7 +15,7 @@ its Linux / Windows / macOS installers, grouped by CPU architecture.
 | [OpenCode Desktop](https://opencode.ai) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
 | [OpenCode CLI](https://opencode.ai) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
 | [Codex CLI](https://github.com/openai/codex) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
-| [ChatGPT Desktop (Codex)](https://developers.openai.com/codex/app) | amd64, arm64 | — | — |
+| [ChatGPT Desktop (Codex)](https://developers.openai.com/codex/app) | amd64, arm64 | — | universal (cask) |
 | [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) | amd64, arm64 | — | — |
 | [Darkline](https://anoma.ly/darkline/) | amd64, arm64 | amd64, arm64 | universal (cask) |
 
@@ -110,11 +110,15 @@ scripts/
   build-index.sh                # Release index UI (platform/CPU installers)
   yaml-get.py                   # YAML reader
   backfill-history.sh           # Upstream release + asset discovery
+  backfill-darkline-history.py  # Reconstruct Darkline history from CI logs
+  backfill-chatgpt-history.py   # Discover versioned ChatGPT upstream builds
+  hf-backfill-assets.py         # Upload tracked version-pinned debs to HF
   backfill-debs.sh              # Budgeted historical .deb downloader
   verify.sh                     # Offline artifact / script self-check
 
 bucket/                         # Scoop manifests (generated)
 Formula/                        # Homebrew formulas (generated)
+Casks/                          # Homebrew casks for macOS apps
 tracked/                        # Version + installer asset tracking
 
 .github/workflows/update.yml    # Single CI workflow (every 6h, rebuild mode)
@@ -197,12 +201,13 @@ Homebrew cask `codex`; Scoop and Homebrew use the GitHub release assets. Its
 tracked history covers the 198 stable releases from `0.2.0` to `0.179.0` that
 have GitHub release assets.
 
-ChatGPT Desktop (the ChatGPT app that embeds Codex) has no versioned upstream
-URLs: CI reads the version from the remote `.deb` control file
-(`https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/...`) and
-mirrors the upstream `chatgpt` debs as
-`chatgpt_<version>_<arch>.deb`; macOS uses the upstream DMG and Windows the
-MSIX/Store packages.
+ChatGPT Desktop (the ChatGPT app that embeds Codex) uses the `latest` URLs
+for CI version detection and mirrors the current `.deb` as
+`chatgpt_<version>_<arch>.deb`. The upstream APT pool also keeps version-pinned
+`.deb` files for every historical release (and version-pinned macOS zips), so
+`scripts/backfill-chatgpt-history.py` probes public downstream packaging
+histories plus the upstream pool to track all 90 available versions
+(`26.803.81509`–`26.1215.22330`).
 
 Hugging Face CLI (`huggingface_hub`) is packaged from PyPI wheels into
 `hf-cli_<version>_<arch>.deb`, bundling the Python dependencies for the target
@@ -213,7 +218,11 @@ stable release.
 
 Darkline is a rolling `dev` build from `anoma.ly/release/darkline/desktop/dev`;
 CI reads the version from the remote `.deb` control file and mirrors
-`darkline_<version>_<arch>.deb` for amd64/arm64.
+`darkline_<version>_<arch>.deb` for amd64/arm64. The channel manifest only
+advertises the current build, but older files remain downloadable forever by
+sha256. `scripts/backfill-darkline-history.py` reconstructs the version/asset
+history from Darkline's public release workflow logs, covering all 51
+successful dev builds (`0.0.0~dev.9-1`–`0.0.0~dev.288-1`).
 
 The Hugging Face repo mirrors only the `.deb` pool, at
 `pool/main/<letter>/<package>/<package>_<version>_<arch>.deb`. CI uploads it
@@ -223,10 +232,14 @@ variables). GitHub Pages serves the lightweight `index.html` and
 for large debs.
 
 ```bash
-bash scripts/backfill-history.sh   # discover versions + installer assets
-bash scripts/backfill-debs.sh      # budgeted historical .deb downloader
-git add -f docs/pool/              # pool/*.deb is gitignored — force-add to publish
-bash scripts/verify.sh             # offline self-check
+bash scripts/backfill-history.sh                 # discover versions + installer assets
+python3 scripts/backfill-chatgpt-history.py      # version-pinned ChatGPT releases
+python3 scripts/backfill-darkline-history.py     # Darkline release workflow history
+python3 scripts/hf-backfill-assets.py chatgpt    # mirror missing tracked debs to HF
+python3 scripts/hf-backfill-assets.py darkline
+bash scripts/backfill-debs.sh                    # budgeted historical .deb downloader
+git add -f docs/pool/                            # pool/*.deb is gitignored — force-add to publish
+bash scripts/verify.sh                           # offline self-check
 ```
 
 `backfill-debs.sh` is budgeted (`BUDGET_MB`, `MAX_GH`, `MAX_RUSTDESK`,
