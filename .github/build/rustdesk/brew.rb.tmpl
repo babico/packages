@@ -24,8 +24,15 @@ class Rustdesk < Formula
   end
 
   on_linux do
-    url "${LINUX_AMD64_URL}"
-    sha256 "${LINUX_AMD64_SHA256}"
+    on_arm do
+      url "${LINUX_ARM_URL}"
+      sha256 "${LINUX_ARM_SHA256}"
+    end
+    on_intel do
+      url "${LINUX_AMD64_URL}"
+      sha256 "${LINUX_AMD64_SHA256}"
+    end
+
     version "${VERSION}"
 
     def install

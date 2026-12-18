@@ -7,6 +7,10 @@
         "64bit": {
             "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_amd64.zip",
             "hash": "fbf16c540c4c167fd0b55da15e52cd62ee47a36bdb54e3092583699eff301ef7"
+        },
+        "arm64": {
+            "url": "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_windows_arm64.zip",
+            "hash": "b5c83ab9c836e89ebbe779902495565903b9eddf98688c7bf4af8898693c087e"
         }
     },
     "bin": "bin/gh.exe"

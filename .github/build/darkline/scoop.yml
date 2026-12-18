@@ -1,0 +1,5 @@
+format: scoop
+
+download_url: "https://anoma.ly/release/darkline/desktop/dev/${SUFFIX}"
+suffix_64: windows-x64-portable
+suffix_arm64: windows-arm64-portable

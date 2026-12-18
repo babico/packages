@@ -587,7 +587,7 @@ build_scoop() {
         win_name=$(echo "$assets" | jq -r --arg ext "$asset_ext" \
           '[.assets[] | select(.name | test("." + $ext + "$"; "i")) | select(.name | test("blockmap"; "i") | not) | select(.name | test("arm64|armv7|386|i686"; "i") | not) | select(.name | test("win|x86_64"; "i"))] | .[0].name // empty')
         arm_name=$(echo "$assets" | jq -r --arg ext "$asset_ext" \
-          '[.assets[] | select(.name | test("." + $ext + "$"; "i")) | select(.name | test("blockmap"; "i") | not) | select(.name | test("aarch64|arm64"; "i")) | select(.name | test("win|x86_64"; "i"))] | .[0].name // empty')
+          '[.assets[] | select(.name | test("." + $ext + "$"; "i")) | select(.name | test("blockmap"; "i") | not) | select(.name | test("aarch64|arm64"; "i")) | select(.name | test("win|x86_64|aarch64"; "i"))] | .[0].name // empty')
       else
         win_name=$(echo "$assets" | jq -r \
           '[.assets[] | select(.name | test("\\.(exe|msi|zip)$"; "i")) | select(.name | test("win|x86|x64|amd64|arm64"; "i")) | select(.name | test("blockmap"; "i") | not)] |
@@ -623,7 +623,7 @@ build_scoop() {
         hash32=$(sha256_url "$url32") || { echo "    [error] scoop: cannot hash $url32"; return 1; }
       fi
       ;;
-    npm_update)
+    npm_update|deb_latest)
       local dl_tpl suf64 suf_arm64
       dl_tpl=$(yget "$sf" download_url)
       suf64=$(yget "$sf" suffix_64)
@@ -698,7 +698,7 @@ build_brew() {
         mac_x86_url=$(resolve_url "$dl_tpl" "$version" "$suffix")
         mac_x86_hash=$(sha256_url "$mac_x86_url") || { echo "    [error] brew: cannot hash $mac_x86_url"; return 1; }
         ;;
-      deb:arm64|deb:armhf)
+      deb:arm64)
         lin_arm_url=$(resolve_url "$dl_tpl" "$version" "$suffix")
         lin_arm_hash=$(sha256_url "$lin_arm_url") || { echo "    [error] brew: cannot hash $lin_arm_url"; return 1; }
         ;;
@@ -811,7 +811,7 @@ main() {
     git pull --rebase origin main || true
     git add -A tracked/
     git add -A docs/dists/ docs/index.html docs/apt-repo.gpg 2>/dev/null || true
-    git add -A bucket/ Formula/
+    git add -A bucket/ Formula/ Casks/
     git add -A .github/build/
     git commit -m "chore: update packages" || echo "Nothing to commit"
     git push

@@ -23,8 +23,8 @@ class Gh < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_armv6.deb"
-      sha256 "5260581d82409079b77fbd6dfb16e31566f57079fc7959cd0be27e915d2f357e"
+      url "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_arm64.deb"
+      sha256 "dc79baf37de1cd59e48ea51176ab2e2f86822da14fc1f7aec7a9c5f6792843ac"
     end
     on_intel do
       url "https://github.com/cli/cli/releases/download/v2.108.0/gh_2.108.0_linux_amd64.deb"

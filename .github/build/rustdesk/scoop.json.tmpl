@@ -6,12 +6,17 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/rustdesk/rustdesk/releases/download/${VERSION}/rustdesk-${VERSION}-x86_64.exe",
-            "hash": "${SHA256}"
+            "hash": "${SHA256_64}"
+        },
+        "arm64": {
+            "url": "https://github.com/rustdesk/rustdesk/releases/download/${VERSION}/rustdesk-${VERSION}-aarch64.exe",
+            "hash": "${SHA256_ARM64}"
         }
     },
     "installer": {
         "script": [
-            "$process = Start-Process -FilePath \"$dir\\rustdesk-${VERSION}-x86_64.exe\" -ArgumentList @('/S') -Wait -PassThru",
+            "$exe = Get-ChildItem \"$dir\\rustdesk-*.exe\" | Select-Object -First 1",
+            "$process = Start-Process -FilePath $exe.FullName -ArgumentList @('/S') -Wait -PassThru",
             "exit $process.ExitCode"
         ]
     },

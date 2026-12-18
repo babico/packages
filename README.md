@@ -7,17 +7,17 @@ its Linux / Windows / macOS installers, grouped by CPU architecture.
 
 | App | APT (Linux) | Scoop (Windows) | Homebrew (macOS/Linux) |
 |-----|-------------|-----------------|----------------------|
-| [RustDesk](https://rustdesk.com) | amd64, arm64, armhf | amd64 | arm64, x86, amd64 |
-| [Mattermost Desktop](https://mattermost.com) | amd64, arm64 | amd64 | arm64, x86, amd64 |
+| [RustDesk](https://rustdesk.com) | amd64, arm64, armhf | amd64, arm64 | arm64, x86, amd64 |
+| [Mattermost Desktop](https://mattermost.com) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
 | [Tixati](https://tixati.com) | amd64, i386 | amd64 | amd64 (Linux only) |
-| [GitHub CLI](https://cli.github.com) | amd64, i386, arm64, armhf | amd64 | arm64, x86, amd64 |
+| [GitHub CLI](https://cli.github.com) | amd64, i386, arm64, armhf | amd64, arm64 | arm64, x86, amd64 |
 | [Apidog](https://apidog.com) | amd64 | amd64, x86 | arm64, x86, amd64 |
 | [OpenCode Desktop](https://opencode.ai) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
 | [OpenCode CLI](https://opencode.ai) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
 | [Codex CLI](https://github.com/openai/codex) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
 | [ChatGPT Desktop (Codex)](https://developers.openai.com/codex/app) | amd64, arm64 | — | — |
 | [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) | amd64, arm64 | — | — |
-| [Darkline](https://anoma.ly/darkline/) | amd64, arm64 | — | — |
+| [Darkline](https://anoma.ly/darkline/) | amd64, arm64 | amd64, arm64 | universal (cask) |
 
 ---
 
@@ -70,7 +70,7 @@ echo "deb [trusted=yes] https://huggingface.co/datasets/babico/packages/resolve/
 
 ```bash
 scoop bucket add personal https://github.com/babico/packages
-scoop install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli codex-cli
+scoop install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli codex-cli darkline
 ```
 
 ---
@@ -81,6 +81,7 @@ scoop install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli
 brew tap babico/packages
 brew install rustdesk mattermost-desktop gh apidog opencode opencode-cli codex-cli    # macOS + Linux
 brew install tixati                                   # Linux only
+brew install --cask darkline chatgpt                  # macOS apps
 ```
 
 ---

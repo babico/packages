@@ -6,7 +6,11 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/cli/cli/releases/download/v${VERSION}/gh_${VERSION}_windows_amd64.zip",
-            "hash": "${SHA256}"
+            "hash": "${SHA256_64}"
+        },
+        "arm64": {
+            "url": "https://github.com/cli/cli/releases/download/v${VERSION}/gh_${VERSION}_windows_arm64.zip",
+            "hash": "${SHA256_ARM64}"
         }
     },
     "bin": "bin/gh.exe"

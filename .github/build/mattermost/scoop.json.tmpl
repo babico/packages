@@ -6,12 +6,18 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/mattermost/desktop/releases/download/v${VERSION}/mattermost-desktop-${VERSION}-win-x64.msi",
-            "hash": "${SHA256}"
+            "hash": "${SHA256_64}"
+        },
+        "arm64": {
+            "url": "https://github.com/mattermost/desktop/releases/download/v${VERSION}/mattermost-desktop-${VERSION}-win-arm64.msi",
+            "hash": "${SHA256_ARM64}"
         }
     },
     "installer": {
         "script": [
-            "msiexec /i \"$dir\\mattermost-desktop-${VERSION}-win-x64.msi\" /qn /norestart"
+            "$msi = Get-ChildItem \"$dir\\mattermost-desktop-*-win-*.msi\" | Select-Object -First 1",
+            "$process = Start-Process -FilePath msiexec.exe -ArgumentList @('/i', $msi.FullName, '/qn', '/norestart') -Wait -PassThru",
+            "exit $process.ExitCode"
         ]
     },
     "uninstaller": {
