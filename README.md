@@ -112,6 +112,7 @@ scripts/
   backfill-history.sh           # Upstream release + asset discovery
   backfill-darkline-history.py  # Reconstruct Darkline history from CI logs
   backfill-chatgpt-history.py   # Discover versioned ChatGPT upstream builds
+  hf_rate_limit.py              # Shared 127-commit/hour HF boundary limiter
   hf-backfill-assets.py         # Upload tracked version-pinned debs to HF
   backfill-debs.sh              # Budgeted historical .deb downloader
   verify.sh                     # Offline artifact / script self-check
@@ -229,7 +230,10 @@ The Hugging Face repo mirrors only the `.deb` pool, at
 with `scripts/publish-hf.sh` (`HF_TOKEN` secret, `HF_REPO`/`HF_REPO_TYPE`
 variables). GitHub Pages serves the lightweight `index.html` and
 `apt-repo.gpg`; this avoids the GitHub Pages 1 GB and git 100 MiB file limits
-for large debs.
+for large debs. Local backfill workers share a flock-protected commit journal
+(`scripts/hf_rate_limit.py`) capped at 127 commits per wall-clock hour; when
+the hour's budget is full (or HF returns 429) they sleep until the next hour
+boundary before continuing.
 
 ```bash
 bash scripts/backfill-history.sh                 # discover versions + installer assets

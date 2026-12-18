@@ -13,8 +13,10 @@ echo "==> 1. syntax"
 for f in scripts/*.sh; do
   bash -n "$f" || fail "bash syntax: $f"
 done
-python3 - <<'PY' || fail "python syntax: scripts/yaml-get.py"
-compile(open("scripts/yaml-get.py").read(), "scripts/yaml-get.py", "exec")
+python3 - <<'PY' || fail "python syntax: scripts/*.py"
+import pathlib
+for path in pathlib.Path("scripts").glob("*.py"):
+    compile(path.read_text(), str(path), "exec")
 PY
 ok "all scripts parse"
 

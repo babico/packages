@@ -12,6 +12,8 @@ import time
 
 from huggingface_hub import CommitOperationAdd, HfApi
 
+from hf_rate_limit import commit_with_limit, retry_sleep
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 APP = "hf-cli"
 LETTER = "h"
@@ -19,7 +21,6 @@ HF_REPO = os.environ.get("HF_REPO", "babico/packages")
 HF_REPO_TYPE = os.environ.get("HF_REPO_TYPE", "dataset")
 WORKERS = int(os.environ.get("WORKERS", "2"))
 BATCH_FILES = int(os.environ.get("BATCH_FILES", "100"))
-SLEEP_429 = float(os.environ.get("SLEEP_429", "900"))
 TEMPLATE = ROOT / ".github" / "build" / APP / "control.tmpl"
 UV = shutil.which("uv") or os.path.expanduser("~/.local/bin/uv")
 
@@ -44,39 +45,14 @@ def render_control(version, arch):
     return text
 
 
-def is_rate_limit(exc):
-    text = str(exc).lower()
-    return "429" in text or "rate limit" in text
-
-
-def retry_sleep(exc, attempt):
-    if is_rate_limit(exc):
-        print(f"    [rate-limit] sleeping {SLEEP_429:.0f}s before retry", flush=True)
-        time.sleep(SLEEP_429)
-        return
-    time.sleep(min(60, 2 * (attempt + 1)))
-
-
 def commit_batch(api, batch):
-    attempt = 0
-    while True:
-        ops = [CommitOperationAdd(path_in_repo=p, path_or_fileobj=local) for p, local in batch]
-        try:
-            api.create_commit(
-                repo_id=HF_REPO,
-                repo_type=HF_REPO_TYPE,
-                operations=ops,
-                commit_message=f"chore: backfill {len(ops)} hf-cli deb(s)",
-            )
-            return
-        except Exception as exc:
-            if is_rate_limit(exc):
-                retry_sleep(exc, attempt)
-                continue
-            attempt += 1
-            if attempt >= 8:
-                raise
-            retry_sleep(exc, attempt)
+    commit_with_limit(
+        api,
+        lambda: [CommitOperationAdd(path_in_repo=p, path_or_fileobj=local) for p, local in batch],
+        repo_id=HF_REPO,
+        repo_type=HF_REPO_TYPE,
+        commit_message=f"chore: backfill {len(batch)} hf-cli deb(s)",
+    )
 
 
 def build_one(task, outdir):

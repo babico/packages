@@ -20,6 +20,8 @@ import urllib.request
 
 from huggingface_hub import CommitOperationAdd, HfApi
 
+from hf_rate_limit import commit_with_limit, retry_sleep
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 BUILD_DIR = ROOT / ".github" / "build"
 TRACK_DIR = ROOT / "tracked"
@@ -27,7 +29,6 @@ HF_REPO = os.environ.get("HF_REPO", "babico/packages")
 HF_REPO_TYPE = os.environ.get("HF_REPO_TYPE", "dataset")
 BATCH_FILES = int(os.environ.get("BATCH_FILES", "4"))
 DL_WORKERS = int(os.environ.get("DL_WORKERS", "2"))
-SLEEP_429 = float(os.environ.get("SLEEP_429", "600"))
 TMP_DIR = os.environ.get("TMPDIR", "/home/babico/.cache/opencode/tmp")
 
 
@@ -51,19 +52,6 @@ def yget(path, key):
 
 def product_dir(app):
     return "mattermost" if app == "mattermost-desktop" else app
-
-
-def is_rate_limit(exc):
-    text = str(exc).lower()
-    return "429" in text or "rate limit" in text
-
-
-def retry_sleep(exc, attempt):
-    if is_rate_limit(exc):
-        print(f"    [rate-limit] sleeping {SLEEP_429:.0f}s before retry", flush=True)
-        time.sleep(SLEEP_429)
-        return
-    time.sleep(min(60, 2 * (attempt + 1)))
 
 
 def fetch_to_temp(url):
@@ -98,28 +86,16 @@ def fetch_to_temp(url):
 
 
 def commit_batch(api, batch):
-    attempt = 0
-    while True:
-        ops = [
+    commit_with_limit(
+        api,
+        lambda: [
             CommitOperationAdd(path_in_repo=path, path_or_fileobj=f)
             for path, f, _url in batch
-        ]
-        try:
-            api.create_commit(
-                repo_id=HF_REPO,
-                repo_type=HF_REPO_TYPE,
-                operations=ops,
-                commit_message=f"chore: backfill {len(ops)} deb(s)",
-            )
-            return
-        except Exception as exc:
-            if is_rate_limit(exc):
-                retry_sleep(exc, attempt)
-                continue
-            attempt += 1
-            if attempt >= 8:
-                raise
-            retry_sleep(exc, attempt)
+        ],
+        repo_id=HF_REPO,
+        repo_type=HF_REPO_TYPE,
+        commit_message=f"chore: backfill {len(batch)} deb(s)",
+    )
 
 
 def main():
