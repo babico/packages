@@ -1,0 +1,23 @@
+{
+    "version": "${VERSION}",
+    "description": "Open-source AI coding agent desktop client",
+    "homepage": "https://opencode.ai",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://opencode.ai/files/bin/${VERSION}/opencode-desktop-win-x64.exe",
+            "hash": "${SHA256_64}"
+        },
+        "arm64": {
+            "url": "https://opencode.ai/files/bin/${VERSION}/opencode-desktop-win-arm64.exe",
+            "hash": "${SHA256_ARM64}"
+        }
+    },
+    "installer": {
+        "script": [
+            "$exe = Get-ChildItem \"$dir\\opencode-desktop-win-*.exe\" | Select-Object -First 1",
+            "$process = Start-Process -FilePath $exe.FullName -ArgumentList @('/S') -Wait -PassThru",
+            "exit $process.ExitCode"
+        ]
+    }
+}

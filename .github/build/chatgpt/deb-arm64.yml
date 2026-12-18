@@ -1,0 +1,5 @@
+format: deb
+arch: arm64
+suffix: chatgpt_arm64.deb
+download_url: "https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/chatgpt_arm64.deb"
+pool_name: "chatgpt_${VERSION}_arm64.deb"

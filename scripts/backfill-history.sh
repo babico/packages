@@ -31,9 +31,12 @@ deb_targets() {
 
 github_history() {
   local product="$1" config="$BUILD_DIR/$product/config.yml"
-  local repo prefix targets page=1 resp count tmp
+  local repo prefix targets page=1 resp count tmp vregex aregex dedupe
   repo=$(yget "$config" repo)
   prefix=$(yget "$config" version_prefix)
+  vregex=$(yget "$config" version_regex)
+  aregex=$(yget "$config" asset_regex)
+  dedupe=$(yget "$config" dedupe_assets | tr '[:upper:]' '[:lower:]')
   targets=$(deb_targets "$product")
   tmp=$(mktemp)
 
@@ -41,7 +44,8 @@ github_history() {
     resp=$(curl -sSf "${GH_API_ARGS[@]}" \
       "https://api.github.com/repos/${repo}/releases?per_page=100&page=${page}")
     count=$(jq 'length' <<<"$resp")
-    jq -c --argjson targets "$targets" --arg prefix "$prefix" '
+    jq -c --argjson targets "$targets" --arg prefix "$prefix" \
+      --arg vregex "$vregex" --arg aregex "$aregex" --arg dedupe "$dedupe" '
       def cpu($n):
         if ($n | test("aarch64|arm64"; "i")) then "arm64"
         elif ($n | test("armv[0-9]|armhf|arm"; "i")) then "armhf"
@@ -49,18 +53,32 @@ github_history() {
         elif ($n | test("i386|i686|386|x86"; "i")) then "i386"
         else null end;
       def classify($n; $url):
-        if ($n | test("\\.deb$"; "i")) then {os: "linux", cpu: cpu($n), url: $url, name: $n}
+        if ($n | test("\\.deb$"; "i")) or (($n | test("\\.tar\\.gz$"; "i")) and ($n | test("linux"; "i")))
+          then {os: "linux", cpu: cpu($n), url: $url, name: $n}
         elif (($n | test("\\.(exe|msi)$"; "i")) or (($n | test("\\.zip$"; "i")) and ($n | test("win"; "i"))))
           then {os: "windows", cpu: cpu($n), url: $url, name: $n}
-        elif (($n | test("\\.(dmg|pkg)$"; "i")) or (($n | test("\\.zip$"; "i")) and ($n | test("mac|darwin|osx"; "i"))))
+        elif (($n | test("\\.(dmg|pkg)$"; "i")) or (($n | test("\\.(zip|tar\\.gz)$"; "i")) and ($n | test("mac|darwin|osx"; "i"))))
           then {os: "macos", cpu: cpu($n), url: $url, name: $n}
         else null end;
+      def asset_rank($a):
+        if $a.os == "windows" then
+          if ($a.name | endswith(".exe.zip")) then 0
+          elif ($a.name | startswith("codex-package-")) then 1
+          else 2 end
+        elif ($a.name | startswith("codex-package-")) then 0
+        elif ($a.name | test("musl|darwin")) then 1
+        else 2 end;
       [ .[]
         | select(.draft == false)
         | (.tag_name | ltrimstr($prefix)) as $v
         | select($v | test("^[0-9]"))
+        | select(($vregex == "") or ($v | test($vregex)))
         | . as $r
-        | [ ($r.assets // [])[] | classify(.name; .browser_download_url) | select(. != null and .cpu != null) ] as $assets
+        | [ ($r.assets // [])[]
+            | select($aregex == "" or (.name | test($aregex; "i")))
+            | classify(.name; .browser_download_url)
+            | select(. != null and .cpu != null) ] as $raw
+        | (if $dedupe == "true" then ($raw | group_by([.os, .cpu]) | map(sort_by([asset_rank(.), .name])[0])) else $raw end) as $assets
         | { version: $v,
             released_at: ($r.published_at // $r.created_at // ""),
             archs: ([ $assets[].cpu ] | unique),
@@ -136,10 +154,14 @@ merge_history() {
 
 echo "==> Backfilling version history from upstream sources..."
 
+ONLY_PRODUCT="${1:-}"
 for dir in "$BUILD_DIR"/*/; do
   product=$(basename "$dir")
   config="$dir/config.yml"
   [ -f "$config" ] || continue
+  if [ -n "$ONLY_PRODUCT" ] && [ "$product" != "$ONLY_PRODUCT" ]; then
+    continue
+  fi
   name=$(yget "$config" name)
   source=$(yget "$config" source)
   echo "--- $name ($source) ---"
@@ -155,6 +177,23 @@ for dir in "$BUILD_DIR"/*/; do
       # Only "latest" URLs exist upstream. Versions are recorded by the main
       # pipeline, after the artifact is actually downloaded into the pool.
       note "versioned history is driven by the deb download pipeline"
+      continue
+      ;;
+    npm_update)
+      # Latest version comes from the update API; the CLI .deb is built by
+      # the main pipeline from the npm tarball on each update.
+      note "versioned history is driven by the deb build pipeline"
+      continue
+      ;;
+    deb_latest)
+      # Upstream only exposes latest artifact URLs; versions are recorded by
+      # the main pipeline from the deb control file.
+      note "versioned history is driven by the deb download pipeline"
+      continue
+      ;;
+    pypi)
+      # Version list comes from PyPI; historical .debs are built from wheels.
+      note "versioned history is driven by the PyPI release history"
       continue
       ;;
     *)

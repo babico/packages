@@ -1,0 +1,13 @@
+name: darkline
+display: Darkline
+description: Free, open-source native PDF viewer and editor
+homepage: https://anoma.ly/darkline/
+license: Open Source
+maintainer: Darkline maintainers <noreply@localhost>
+source: deb_latest
+version_url: https://anoma.ly/release/darkline/desktop/dev/linux-x64-deb
+pool_letter: d
+version_prefix: ""
+# Upstream only exposes rolling "dev" builds; CI mirrors the latest deb.
+ephemeral_pool: true
+publish_archs: amd64 arm64

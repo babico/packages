@@ -1,0 +1,17 @@
+{
+    "version": "${VERSION}",
+    "description": "Open-source AI coding agent CLI",
+    "homepage": "https://opencode.ai",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://opencode.ai/files/bin/${VERSION}/opencode-windows-x64.zip",
+            "hash": "${SHA256_64}"
+        },
+        "arm64": {
+            "url": "https://opencode.ai/files/bin/${VERSION}/opencode-windows-arm64.zip",
+            "hash": "${SHA256_ARM64}"
+        }
+    },
+    "bin": "opencode.exe"
+}

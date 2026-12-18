@@ -1,0 +1,7 @@
+format: deb
+arch: amd64
+suffix: huggingface_hub-${VERSION}-py3-none-any.whl
+download_url: "https://pypi.org/pypi/huggingface_hub/${VERSION}/json"
+pool_name: "hf-cli_${VERSION}_amd64.deb"
+build_deb: pypi
+python_platform: x86_64-manylinux_2_28

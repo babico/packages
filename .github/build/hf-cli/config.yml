@@ -1,0 +1,13 @@
+name: hf-cli
+display: Hugging Face CLI
+description: Hugging Face Hub command-line interface
+homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
+license: Apache-2.0
+maintainer: Personal Packages <hello@babico.name.tr>
+source: pypi
+pypi_package: huggingface_hub
+pool_letter: h
+version_prefix: ""
+# Wheels + bundled dependencies are ~24 MB; CI rebuilds the deb every run.
+ephemeral_pool: true
+publish_archs: amd64 arm64

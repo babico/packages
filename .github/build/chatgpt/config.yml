@@ -1,0 +1,12 @@
+name: chatgpt
+display: ChatGPT Desktop (Codex)
+description: OpenAI ChatGPT desktop app with Codex
+homepage: https://developers.openai.com/codex/app
+license: Freeware
+source: deb_latest
+version_url: https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/chatgpt_amd64.deb
+pool_letter: c
+version_prefix: ""
+# Debs are ~500 MB each; CI mirrors the latest upstream build into the pool.
+ephemeral_pool: true
+publish_archs: amd64 arm64

@@ -1,0 +1,49 @@
+class OpencodeCli < Formula
+  desc "Open-source AI coding agent CLI"
+  homepage "https://opencode.ai"
+  license "MIT"
+
+  on_macos do
+    on_arm do
+      url "${MAC_ARM_URL}"
+      sha256 "${MAC_ARM_SHA256}"
+    end
+    on_intel do
+      url "${MAC_X86_URL}"
+      sha256 "${MAC_X86_SHA256}"
+    end
+
+    version "${VERSION}"
+
+    def install
+      if File.exist?("opencode")
+        bin.install "opencode"
+      else
+        system "unzip", "-q", pkgfiles.first
+        bin.install "opencode"
+      end
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "${LINUX_ARM_URL}"
+      sha256 "${LINUX_ARM_SHA256}"
+    end
+    on_intel do
+      url "${LINUX_AMD64_URL}"
+      sha256 "${LINUX_AMD64_SHA256}"
+    end
+
+    version "${VERSION}"
+
+    def install
+      if File.exist?("opencode")
+        bin.install "opencode"
+      else
+        system "tar", "xzf", pkgfiles.first
+        bin.install "opencode"
+      end
+    end
+  end
+end

@@ -23,8 +23,19 @@ deb_pattern() {
 OWNER="${GITHUB_REPOSITORY_OWNER:-babico}"
 SLUG="${GITHUB_REPOSITORY:-babico/packages}"
 NAME="${SLUG##*/}"
-URL="https://${OWNER}.github.io/${NAME}"
+SITE_URL="https://${OWNER}.github.io/${NAME}"
 GH_URL="https://github.com/${SLUG}"
+HF_REPO="${HF_REPO:-}"
+HF_REPO_TYPE="${HF_REPO_TYPE:-dataset}"
+if [ -n "$HF_REPO" ]; then
+  case "$HF_REPO_TYPE" in
+    model)   URL="https://huggingface.co/${HF_REPO}/resolve/main" ;;
+    bucket)  URL="https://huggingface.co/buckets/${HF_REPO}/resolve" ;;
+    *)       URL="https://huggingface.co/datasets/${HF_REPO}/resolve/main" ;;
+  esac
+else
+  URL="$SITE_URL"
+fi
 UPDATED=$(date -u '+%Y-%m-%d %H:%M UTC')
 mkdir -p docs
 

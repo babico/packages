@@ -1,0 +1,31 @@
+[
+  {
+    "version": "0.0.0~dev.288-1",
+    "released_at": "2026-12-17T19:22:55Z",
+    "added_at": "2026-12-18T14:25:00Z",
+    "archs": [
+      "amd64",
+      "arm64"
+    ],
+    "assets": [
+      {
+        "os": "macos",
+        "cpu": "universal",
+        "url": "https://anoma.ly/release/darkline/desktop/dev/macos-arm64-dmg",
+        "name": "Darkline-macos-universal.dmg"
+      },
+      {
+        "os": "windows",
+        "cpu": "amd64",
+        "url": "https://anoma.ly/release/darkline/desktop/dev/windows-x64-setup",
+        "name": "darkline-setup-windows-x64.exe"
+      },
+      {
+        "os": "windows",
+        "cpu": "arm64",
+        "url": "https://anoma.ly/release/darkline/desktop/dev/windows-arm64-setup",
+        "name": "darkline-setup-windows-arm64.exe"
+      }
+    ]
+  }
+]

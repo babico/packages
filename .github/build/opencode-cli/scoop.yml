@@ -1,0 +1,5 @@
+format: scoop
+
+download_url: "https://opencode.ai/files/bin/${VERSION}/${SUFFIX}"
+suffix_64: opencode-windows-x64.zip
+suffix_arm64: opencode-windows-arm64.zip

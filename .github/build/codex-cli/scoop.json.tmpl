@@ -1,0 +1,21 @@
+{
+    "version": "${VERSION}",
+    "description": "OpenAI Codex coding agent CLI",
+    "homepage": "https://github.com/openai/codex",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/openai/codex/releases/download/rust-v${VERSION}/codex-x86_64-pc-windows-msvc.exe.zip",
+            "hash": "${SHA256_64}"
+        },
+        "arm64": {
+            "url": "https://github.com/openai/codex/releases/download/rust-v${VERSION}/codex-aarch64-pc-windows-msvc.exe.zip",
+            "hash": "${SHA256_ARM64}"
+        }
+    },
+    "post_install": [
+        "$exe = Get-ChildItem \"$dir\\codex-*-pc-windows-msvc.exe\" | Select-Object -First 1",
+        "if ($exe -and $exe.Name -ne 'codex.exe') { Rename-Item -Path $exe.FullName -NewName 'codex.exe' }"
+    ],
+    "bin": "codex.exe"
+}

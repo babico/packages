@@ -153,7 +153,7 @@ get_release_date() {
   done)
     [ -z "$dl_url" ] && { echo "$NOW"; return; }
     dl_url=$(resolve_url "$dl_url" "$ver" "$first_suffix")
-    rel=$(curl -sSI "$dl_url" 2>/dev/null | grep -i '^Last-Modified:' | sed 's/Last-Modified: *//;s/\r//' || true)
+    rel=$(curl -sSI "$dl_url" 2>/dev/null | grep -i '^Last-Modified:' | head -1 | sed -E 's/^[^:]+:[[:space:]]*//; s/\r$//' || true)
     if [ -n "$rel" ]; then
       rel=$(date -u -d "$rel" +"%Y-%m-%dT%H:%M:%SZ" 2>/dev/null || echo "$NOW")
     fi
@@ -202,6 +202,24 @@ detect_version() {
       rm -f "$zip_tmp"
       echo "$ver"
       ;;
+    npm_update)
+      local vurl
+      vurl=$(yget "$config" version_url)
+      [ -z "$vurl" ] && { echo ""; return; }
+      curl -sSf "$vurl" | jq -r '.version // empty'
+      ;;
+    deb_latest)
+      local vurl
+      vurl=$(yget "$config" version_url)
+      [ -z "$vurl" ] && { echo ""; return; }
+      python3 "$SCRIPT_DIR/deb-control-field.py" "$vurl" Version
+      ;;
+    pypi)
+      local pkg
+      pkg=$(yget "$config" pypi_package)
+      [ -z "$pkg" ] && { echo ""; return; }
+      curl -sSf "https://pypi.org/pypi/${pkg}/json" | jq -r '.info.version // empty'
+      ;;
     *)
       echo ""
       ;;
@@ -209,6 +227,207 @@ detect_version() {
 }
 
 # ── Download ──────────────────────────────────────────────────────────
+
+# Build a Debian package from an upstream archive (e.g. the OpenCode CLI npm
+# tarball or the Codex CLI release package). The archive is fetched into a temp
+# dir, its binary is installed under /usr/bin — or the whole tree under
+# package_dir with bin_links symlinked into /usr/bin — and DEBIAN/control is
+# rendered from <product>/control.tmpl.
+build_archive_deb() {
+  local product="$1" bf="$2" version="$3" pool_path="$4" dl_url="$5"
+  local config="$BUILD_DIR/$product/config.yml"
+  local name arch pool_name binary_path legacy_shim package_dir bin_links tmp dest
+  name=$(yget "$config" name)
+  arch=$(yget "$bf" arch)
+  pool_name=$(echo "$(yget "$bf" pool_name)" | sed "s|\${VERSION}|$version|g")
+  dest="$pool_path/$pool_name"
+
+  if [ -f "$dest" ]; then
+    echo "    [skip]  $pool_name"
+    return 0
+  fi
+
+  binary_path=$(yget "$bf" binary_path)
+  [ -z "$binary_path" ] && binary_path="package/bin/opencode"
+  legacy_shim=$(yget "$bf" legacy_shim)
+  package_dir=$(yget "$bf" package_dir)
+  package_dir="${package_dir#/}"
+  bin_links=$(yget "$bf" bin_links)
+
+  tmp=$(mktemp -d)
+  mkdir -p "$tmp/src"
+  echo "    [fetch] $name $version ($arch) via archive"
+  local http
+  http=$(curl -sSL --max-time 600 -w "%{http_code}" -o "$tmp/package.tgz" "$dl_url" || true)
+  if [ "$http" != "200" ]; then
+    echo "    [miss]  $name $version — HTTP $http"
+    rm -rf "$tmp"
+    return 1
+  fi
+
+  if ! tar -xzf "$tmp/package.tgz" -C "$tmp/src"; then
+    echo "    [error] cannot extract package archive"
+    rm -rf "$tmp"
+    return 1
+  fi
+
+  local root="$tmp/debroot" bin_name
+  mkdir -p "$root/usr/bin" "$root/DEBIAN"
+  if [ -n "$package_dir" ]; then
+    if [ ! -d "$tmp/src" ]; then
+      echo "    [error] package archive has no files"
+      rm -rf "$tmp"
+      return 1
+    fi
+    mkdir -p "$root/$package_dir"
+    cp -a "$tmp/src/." "$root/$package_dir/"
+    local link
+    for link in $bin_links; do
+      if [ -e "$root/$package_dir/bin/$link" ]; then
+        ln -s "/$package_dir/bin/$link" "$root/usr/bin/$link"
+      fi
+    done
+  else
+    if [ ! -f "$tmp/src/$binary_path" ]; then
+      echo "    [error] package archive missing $binary_path"
+      rm -rf "$tmp"
+      return 1
+    fi
+    bin_name=$(basename "$binary_path")
+    install -m 0755 "$tmp/src/$binary_path" "$root/usr/bin/$bin_name"
+    [ -n "$legacy_shim" ] && ln -s "$bin_name" "$root/usr/bin/$legacy_shim"
+  fi
+
+  local tmpl="$BUILD_DIR/$product/control.tmpl" control
+  if [ -f "$tmpl" ]; then
+    local maintainer homepage desc
+    maintainer=$(yget "$config" maintainer)
+    [ -z "$maintainer" ] && maintainer="Personal Packages <hello@babico.name.tr>"
+    homepage=$(yget "$config" homepage)
+    desc=$(yget "$config" description)
+    control=$(sed -e "s|\${PACKAGE}|$name|g" \
+                  -e "s|\${VERSION}|$version|g" \
+                  -e "s|\${ARCH}|$arch|g" \
+                  -e "s|\${MAINTAINER}|$maintainer|g" \
+                  -e "s|\${HOMEPAGE}|$homepage|g" \
+                  -e "s|\${DESCRIPTION}|$desc|g" "$tmpl")
+  else
+    control=$(printf 'Package: %s\nVersion: %s\nArchitecture: %s\nMaintainer: %s\nSection: utils\nPriority: optional\nHomepage: %s\nDescription: %s\n' \
+      "$name" "$version" "$arch" "$(yget "$config" maintainer)" "$(yget "$config" homepage)" "$(yget "$config" description)")
+  fi
+  printf '%s\n' "$control" > "$root/DEBIAN/control"
+
+  if dpkg-deb --build --root-owner-group "$root" "${dest}.tmp" >/dev/null; then
+    mv "${dest}.tmp" "$dest"
+    echo "    [ok]    $pool_name ($(du -sh "$dest" | cut -f1))"
+    rm -rf "$tmp"
+    return 0
+  fi
+  rm -f "${dest}.tmp"
+  echo "    [error] dpkg-deb failed for $pool_name"
+  rm -rf "$tmp"
+  return 1
+}
+
+# Backwards-compatible name for the original npm-tarball-only builder.
+build_npm_deb() { build_archive_deb "$@"; }
+
+# Build a Debian package around a PyPI CLI package (e.g. huggingface_hub),
+# bundling the target-platform Python wheels under /opt/hf-cli/site-packages.
+build_pypi_deb() {
+  local product="$1" bf="$2" version="$3" pool_path="$4"
+  local config="$BUILD_DIR/$product/config.yml"
+  local name arch pool_name pkg platform tmp dest uv_bin
+  name=$(yget "$config" name)
+  arch=$(yget "$bf" arch)
+  pkg=$(yget "$config" pypi_package)
+  platform=$(yget "$bf" python_platform)
+  pool_name=$(echo "$(yget "$bf" pool_name)" | sed "s|\${VERSION}|$version|g")
+  dest="$pool_path/$pool_name"
+
+  if [ -f "$dest" ]; then
+    echo "    [skip]  $pool_name"
+    return 0
+  fi
+  if [ -z "$pkg" ] || [ -z "$platform" ]; then
+    echo "    [error] pypi: missing pypi_package or python_platform"
+    return 1
+  fi
+  uv_bin=$(command -v uv 2>/dev/null || true)
+  if [ -z "$uv_bin" ] && [ -x "$HOME/.local/bin/uv" ]; then
+    uv_bin="$HOME/.local/bin/uv"
+  fi
+  if [ -z "$uv_bin" ]; then
+    echo "    [error] pypi: uv is required to build $pool_name"
+    return 1
+  fi
+
+  tmp=$(mktemp -d)
+  local root="$tmp/debroot"
+  local site="$root/opt/hf-cli/site-packages"
+  mkdir -p "$site" "$root/DEBIAN" "$root/usr/bin"
+  echo "    [fetch] $name $version ($arch) via PyPI"
+  if ! TMPDIR="${TMPDIR:-/tmp}" "$uv_bin" pip install --quiet \
+      --target "$site" \
+      --python-platform "$platform" \
+      --python-version 3.12 \
+      --only-binary :all: \
+      "${pkg}==${version}"; then
+    echo "    [miss]  $pkg==$version ($arch)"
+    rm -rf "$tmp"
+    return 1
+  fi
+  # PyYAML's optional C extension is tied to CPython 3.12; keep its pure
+  # Python implementation so the package works with the system python3.
+  find "$site" -name '*.so' ! -path '*/hf_xet/*' -delete 2>/dev/null || true
+
+  cat > "$root/usr/bin/hf" <<'HFEOF'
+#!/usr/bin/python3
+import sys
+sys.path.insert(0, "/opt/hf-cli/site-packages")
+try:
+    from huggingface_hub.cli.hf import main
+except ImportError:
+    try:
+        from huggingface_hub.commands.huggingface_cli import main
+    except ImportError:
+        from huggingface_hub.cli.huggingface_cli import main
+if __name__ == "__main__":
+    sys.exit(main())
+HFEOF
+  chmod 0755 "$root/usr/bin/hf"
+  ln -s hf "$root/usr/bin/huggingface-cli"
+
+  local tmpl="$BUILD_DIR/$product/control.tmpl" control
+  if [ -f "$tmpl" ]; then
+    local maintainer homepage desc
+    maintainer=$(yget "$config" maintainer)
+    [ -z "$maintainer" ] && maintainer="Personal Packages <hello@babico.name.tr>"
+    homepage=$(yget "$config" homepage)
+    desc=$(yget "$config" description)
+    control=$(sed -e "s|\${PACKAGE}|$name|g" \
+                  -e "s|\${VERSION}|$version|g" \
+                  -e "s|\${ARCH}|$arch|g" \
+                  -e "s|\${MAINTAINER}|$maintainer|g" \
+                  -e "s|\${HOMEPAGE}|$homepage|g" \
+                  -e "s|\${DESCRIPTION}|$desc|g" "$tmpl")
+  else
+    control=$(printf 'Package: %s\nVersion: %s\nArchitecture: %s\nMaintainer: %s\nSection: utils\nPriority: optional\nHomepage: %s\nDepends: python3\nDescription: %s\n' \
+      "$name" "$version" "$arch" "$(yget "$config" maintainer)" "$(yget "$config" homepage)" "$(yget "$config" description)")
+  fi
+  printf '%s\n' "$control" > "$root/DEBIAN/control"
+
+  if dpkg-deb --build --root-owner-group -Zxz -z1 "$root" "${dest}.tmp" >/dev/null; then
+    mv "${dest}.tmp" "$dest"
+    echo "    [ok]    $pool_name ($(du -sh "$dest" | cut -f1))"
+    rm -rf "$tmp"
+    return 0
+  fi
+  rm -f "${dest}.tmp"
+  echo "    [error] dpkg-deb failed for $pool_name"
+  rm -rf "$tmp"
+  return 1
+}
 
 download() {
   local product="$1" version="$2"
@@ -235,13 +454,23 @@ download() {
 
     case "$format" in
       deb)
-        local extract
+        local extract build_deb
         extract=$(yget "$bf" extract)
         extract=$(echo "$extract" | tr '[:upper:]' '[:lower:]')
+        build_deb=$(yget "$bf" build_deb)
+        build_deb=$(echo "$build_deb" | tr '[:upper:]' '[:lower:]')
         local dl_url
         dl_url=$(resolve_url "$dl_url_tpl" "$version" "$suffix")
 
-        if [ "$extract" = "true" ]; then
+        if [ "$build_deb" = "true" ]; then
+          if build_archive_deb "$product" "$bf" "$version" "$pool_path" "$dl_url"; then
+            ((ok++)) || true
+          fi
+        elif [ "$build_deb" = "pypi" ]; then
+          if build_pypi_deb "$product" "$bf" "$version" "$pool_path"; then
+            ((ok++)) || true
+          fi
+        elif [ "$extract" = "true" ]; then
           local inner_pattern expected_name zip_tmp
           inner_pattern=$(yget "$bf" inner_pattern)
           expected_name=$(deb_glob "$inner_pattern" "$version" || true)
@@ -347,26 +576,33 @@ build_scoop() {
   sf="$BUILD_DIR/$product/scoop.yml"
   asset_ext=$(yget "$sf" asset_ext)
 
-  local url64="" hash64="" url32="" hash32=""
+  local url64="" hash64="" url32="" hash32="" url_arm64="" hash_arm64=""
 
   case "$source" in
     github)
-      local assets win_name
+      local assets win_name arm_name
       assets=$(curl -sSf "${GH_API_ARGS[@]}" \
         "https://api.github.com/repos/${repo}/releases/tags/${prefix}${version}")
       if [ -n "$asset_ext" ]; then
         win_name=$(echo "$assets" | jq -r --arg ext "$asset_ext" \
           '[.assets[] | select(.name | test("." + $ext + "$"; "i")) | select(.name | test("blockmap"; "i") | not) | select(.name | test("arm64|armv7|386|i686"; "i") | not) | select(.name | test("win|x86_64"; "i"))] | .[0].name // empty')
+        arm_name=$(echo "$assets" | jq -r --arg ext "$asset_ext" \
+          '[.assets[] | select(.name | test("." + $ext + "$"; "i")) | select(.name | test("blockmap"; "i") | not) | select(.name | test("aarch64|arm64"; "i")) | select(.name | test("win|x86_64"; "i"))] | .[0].name // empty')
       else
         win_name=$(echo "$assets" | jq -r \
           '[.assets[] | select(.name | test("\\.(exe|msi|zip)$"; "i")) | select(.name | test("win|x86|x64|amd64|arm64"; "i")) | select(.name | test("blockmap"; "i") | not)] |
            (map(select(.name | endswith(".msi"))) | .[0].name // empty) //
            (map(select(.name | endswith(".exe"))) | .[0].name // empty) //
            (map(select(.name | endswith(".zip"))) | .[0].name // empty)')
+        arm_name=""
       fi
       [ -n "$win_name" ] || { echo "    [error] scoop: no ${asset_ext:-windows} asset for $version"; return 1; }
       url64=$(echo "$assets" | jq -r --arg n "$win_name" '.assets[] | select(.name == $n) | .browser_download_url')
       hash64=$(sha256_url "$url64") || { echo "    [error] scoop: cannot hash $url64"; return 1; }
+      if [ -n "$arm_name" ]; then
+        url_arm64=$(echo "$assets" | jq -r --arg n "$arm_name" '.assets[] | select(.name == $n) | .browser_download_url')
+        hash_arm64=$(sha256_url "$url_arm64") || { echo "    [error] scoop: cannot hash $url_arm64"; return 1; }
+      fi
       ;;
     http_listing)
       local dl_tpl
@@ -387,10 +623,26 @@ build_scoop() {
         hash32=$(sha256_url "$url32") || { echo "    [error] scoop: cannot hash $url32"; return 1; }
       fi
       ;;
+    npm_update)
+      local dl_tpl suf64 suf_arm64
+      dl_tpl=$(yget "$sf" download_url)
+      suf64=$(yget "$sf" suffix_64)
+      suf_arm64=$(yget "$sf" suffix_arm64)
+      url64=$(echo "$dl_tpl" | sed "s|\${VERSION}|$version|g; s|\${SUFFIX}|$suf64|g")
+      hash64=$(sha256_url "$url64") || { echo "    [error] scoop: cannot hash $url64"; return 1; }
+      if [ -n "$suf_arm64" ]; then
+        url_arm64=$(echo "$dl_tpl" | sed "s|\${VERSION}|$version|g; s|\${SUFFIX}|$suf_arm64|g")
+        hash_arm64=$(sha256_url "$url_arm64") || { echo "    [error] scoop: cannot hash $url_arm64"; return 1; }
+      fi
+      ;;
   esac
 
   if grep -q '\${SHA256_32}' "$tmpl" && [ -z "$hash32" ]; then
     echo "    [error] scoop: template needs SHA256_32 but no 32-bit source is configured"
+    return 1
+  fi
+  if grep -q '\${SHA256_ARM64}' "$tmpl" && [ -z "$hash_arm64" ]; then
+    echo "    [error] scoop: template needs SHA256_ARM64 but no arm64 source is configured"
     return 1
   fi
 
@@ -400,6 +652,7 @@ build_scoop() {
   out=$(echo "$out" | sed "s|\${VERSION}|$version|g")
   out=$(echo "$out" | sed "s|\${SHA256_64}|$hash64|g")
   out=$(echo "$out" | sed "s|\${SHA256_32}|$hash32|g")
+  out=$(echo "$out" | sed "s|\${SHA256_ARM64}|$hash_arm64|g")
   out=$(echo "$out" | sed "s|\${SHA256}|$hash64|g")
   if echo "$out" | grep -q '\${[A-Z_]*}'; then
     echo "    [error] scoop: unresolved placeholder after substitution"
@@ -428,10 +681,12 @@ build_brew() {
   for bf in "$BUILD_DIR/$product"/*.yml; do
     [ -f "$bf" ] || continue
     [ "$(basename "$bf")" = "config.yml" ] && continue
-    local fmt arch dl_tpl suffix
+    local fmt arch dl_tpl suffix brew_dl
     fmt=$(yget "$bf" format)
     arch=$(yget "$bf" arch)
     dl_tpl=$(yget "$bf" download_url)
+    brew_dl=$(yget "$bf" brew_download_url)
+    [ -n "$brew_dl" ] && dl_tpl="$brew_dl"
     suffix=$(yget "$bf" suffix)
 
     case "$fmt:$arch" in

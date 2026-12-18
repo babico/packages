@@ -1,0 +1,4 @@
+format: dmg
+arch: arm
+suffix: codex-package-aarch64-apple-darwin.tar.gz
+download_url: "https://github.com/openai/codex/releases/download/rust-v${VERSION}/${SUFFIX}"

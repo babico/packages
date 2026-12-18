@@ -1,0 +1,9 @@
+format: deb
+arch: arm64
+suffix: cli-linux-arm64.tgz
+download_url: "https://registry.npmjs.org/@opencode/cli-linux-arm64/-/cli-linux-arm64-${VERSION}.tgz"
+brew_download_url: "https://opencode.ai/files/bin/${VERSION}/opencode-linux-arm64.tar.gz"
+pool_name: "opencode-cli_${VERSION}_arm64.deb"
+build_deb: true
+binary_path: "package/bin/opencode"
+legacy_shim: opencode2

@@ -1,0 +1,14 @@
+name: opencode-cli
+display: OpenCode CLI
+description: Open-source AI coding agent CLI
+homepage: https://opencode.ai
+license: MIT
+maintainer: Personal Packages <hello@babico.name.tr>
+source: npm_update
+version_url: https://opencode.ai/update/api/latest/cli/npm
+pool_letter: o
+version_prefix: ""
+# CLI .debs are repackaged from npm tarballs (~120 MB each), over git's
+# 100 MiB limit; CI rebuilds them into the pool every run.
+ephemeral_pool: true
+publish_archs: amd64 arm64

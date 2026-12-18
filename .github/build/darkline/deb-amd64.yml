@@ -1,0 +1,5 @@
+format: deb
+arch: amd64
+suffix: linux-x64-deb
+download_url: "https://anoma.ly/release/darkline/desktop/dev/linux-x64-deb"
+pool_name: "darkline_${VERSION}_amd64.deb"

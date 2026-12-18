@@ -1,0 +1,49 @@
+class CodexCli < Formula
+  desc "OpenAI Codex coding agent CLI"
+  homepage "https://github.com/openai/codex"
+  license "Apache-2.0"
+
+  on_macos do
+    on_arm do
+      url "${MAC_ARM_URL}"
+      sha256 "${MAC_ARM_SHA256}"
+    end
+    on_intel do
+      url "${MAC_X86_URL}"
+      sha256 "${MAC_X86_SHA256}"
+    end
+
+    version "${VERSION}"
+
+    def install
+      unless File.exist?("bin/codex")
+        system "tar", "xzf", pkgfiles.first
+      end
+      libexec.install Dir["*"]
+      bin.install_symlink libexec/"bin/codex"
+      bin.install_symlink libexec/"bin/codex-code-mode-host" if File.exist?(libexec/"bin/codex-code-mode-host")
+    end
+  end
+
+  on_linux do
+    on_arm do
+      url "${LINUX_ARM_URL}"
+      sha256 "${LINUX_ARM_SHA256}"
+    end
+    on_intel do
+      url "${LINUX_AMD64_URL}"
+      sha256 "${LINUX_AMD64_SHA256}"
+    end
+
+    version "${VERSION}"
+
+    def install
+      unless File.exist?("bin/codex")
+        system "tar", "xzf", pkgfiles.first
+      end
+      libexec.install Dir["*"]
+      bin.install_symlink libexec/"bin/codex"
+      bin.install_symlink libexec/"bin/codex-code-mode-host" if File.exist?(libexec/"bin/codex-code-mode-host")
+    end
+  end
+end

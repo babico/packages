@@ -1,0 +1,13 @@
+name: opencode
+display: OpenCode Desktop
+description: Open-source AI coding agent desktop client
+homepage: https://opencode.ai
+license: MIT
+source: github
+repo: anomalyco/opencode
+pool_letter: o
+version_prefix: v
+# Debs are ~160 MB: too large for git (100 MiB hard limit). CI downloads the
+# current artifact into the pool every run instead of committing it.
+ephemeral_pool: true
+publish_archs: amd64 arm64

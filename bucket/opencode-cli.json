@@ -1,0 +1,17 @@
+{
+    "version": "2.6.4",
+    "description": "Open-source AI coding agent CLI",
+    "homepage": "https://opencode.ai",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://opencode.ai/files/bin/2.6.4/opencode-windows-x64.zip",
+            "hash": "7c4144022253c815081f220c9a41ec1dd0177f731b3c82a433d581aea9d7b760"
+        },
+        "arm64": {
+            "url": "https://opencode.ai/files/bin/2.6.4/opencode-windows-arm64.zip",
+            "hash": "573f4637ea57a3b8032070e3e0ffcc5ac928cbc1e3d0e24684b57635f5a45663"
+        }
+    },
+    "bin": "opencode.exe"
+}

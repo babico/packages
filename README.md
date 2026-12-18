@@ -12,6 +12,12 @@ its Linux / Windows / macOS installers, grouped by CPU architecture.
 | [Tixati](https://tixati.com) | amd64, i386 | amd64 | amd64 (Linux only) |
 | [GitHub CLI](https://cli.github.com) | amd64, i386, arm64, armhf | amd64 | arm64, x86, amd64 |
 | [Apidog](https://apidog.com) | amd64 | amd64, x86 | arm64, x86, amd64 |
+| [OpenCode Desktop](https://opencode.ai) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
+| [OpenCode CLI](https://opencode.ai) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
+| [Codex CLI](https://github.com/openai/codex) | amd64, arm64 | amd64, arm64 | arm64, x86, amd64 |
+| [ChatGPT Desktop (Codex)](https://developers.openai.com/codex/app) | amd64, arm64 | — | — |
+| [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) | amd64, arm64 | — | — |
+| [Darkline](https://anoma.ly/darkline/) | amd64, arm64 | — | — |
 
 ---
 
@@ -20,11 +26,11 @@ its Linux / Windows / macOS installers, grouped by CPU architecture.
 ### Setup
 
 ```bash
-curl -fsSL https://babico.github.io/packages/apt-repo.gpg \
+curl -fsSL https://huggingface.co/datasets/babico/packages/resolve/main/apt-repo.gpg \
   | sudo gpg --dearmor -o /usr/share/keyrings/personal-apt.gpg
 
 echo "deb [signed-by=/usr/share/keyrings/personal-apt.gpg] \
-  https://babico.github.io/packages stable main" \
+  https://huggingface.co/datasets/babico/packages/resolve/main stable main" \
   | sudo tee /etc/apt/sources.list.d/personal-apt.list
 
 sudo apt update
@@ -33,7 +39,7 @@ sudo apt update
 ### Install
 
 ```bash
-sudo apt install rustdesk mattermost-desktop tixati gh apidog
+sudo apt install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli codex-cli chatgpt hf-cli darkline
 ```
 
 ### Install specific version
@@ -54,7 +60,7 @@ sudo apt-mark unhold rustdesk
 ### Unsigned fallback
 
 ```bash
-echo "deb [trusted=yes] https://babico.github.io/packages stable main" \
+echo "deb [trusted=yes] https://huggingface.co/datasets/babico/packages/resolve/main stable main" \
   | sudo tee /etc/apt/sources.list.d/personal-apt.list
 ```
 
@@ -64,7 +70,7 @@ echo "deb [trusted=yes] https://babico.github.io/packages stable main" \
 
 ```bash
 scoop bucket add personal https://github.com/babico/packages
-scoop install rustdesk mattermost-desktop tixati gh apidog
+scoop install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli codex-cli
 ```
 
 ---
@@ -73,7 +79,7 @@ scoop install rustdesk mattermost-desktop tixati gh apidog
 
 ```bash
 brew tap babico/packages
-brew install rustdesk mattermost-desktop gh apidog    # macOS + Linux
+brew install rustdesk mattermost-desktop gh apidog opencode opencode-cli codex-cli    # macOS + Linux
 brew install tixati                                   # Linux only
 ```
 
@@ -82,10 +88,10 @@ brew install tixati                                   # Linux only
 ## Repo structure
 
 ```
-docs/                           # GitHub Pages (APT repo + landing page)
+docs/                           # APT repo mirror + landing page
   index.html                    # generated release index (UI)
-  dists/stable/                 # APT index (Packages, Release, signed)
-  pool/main/{letter}/{app}/     # .deb files (gitignored by default)
+  dists/stable/                 # APT index (Packages, Release, signed) -> Hugging Face
+  pool/main/{letter}/{app}/     # <pkg>_<version>_<arch>.deb -> Hugging Face
 
 .github/build/{product}/        # Build definitions
   config.yml                    # Product metadata
@@ -160,6 +166,60 @@ into `docs/pool/` on every CI run (never committed) so it is included in the
 Pages artifact and can be served, and `publish_archs: amd64` keeps the site
 under the 1 GB limit. Its `assets` are generated from the build configs so the
 index can still show every platform.
+
+OpenCode Desktop has the same size constraint: its `.deb` is ~150–160 MB per
+architecture and uses `ephemeral_pool: true`. Both `amd64` and `arm64` debs are
+rebuilt into the pool and published (with Scoop `64bit` + `arm64` and Homebrew
+macOS arm64/x64 + Linux arm64/amd64). Downloads use the versioned
+`https://opencode.ai/files/bin/${VERSION}/...` URLs; the non-Linux platform
+installers are linked from upstream in the index.
+
+OpenCode CLI has no upstream `.deb`; CI reads its version from
+`https://opencode.ai/update/api/latest/cli/npm`, downloads the matching npm
+tarball (`@opencode/cli-linux-x64` or `cli-linux-arm64`) and packs it into an
+`opencode-cli` Debian package (`build_deb: true` in its `deb-*.yml`, control
+file from `control.tmpl`) on every run. Scoop manifests cover Windows
+`amd64`/`arm64`, and the Homebrew formula covers macOS arm64/x64 and Linux
+arm64/amd64 from the upstream CLI archives. The package installs
+`/usr/bin/opencode` and conflicts with the desktop package, which provides the
+same command. The tracked history covers all 63 stable npm releases
+(`2.0.0`–`2.6.4`) with per-platform asset links; OpenCode Desktop history
+covers the 318 stable releases from `1.0.150` to `2.6.4` that have desktop
+installers. Apidog keeps its known `2.8.55` and current `2.8.58` entries
+(older upstream artifacts are not exposed).
+
+Codex CLI is built the same way from the `openai/codex` release packages
+(`codex-package-*.tar.gz`): the full runtime tree is installed under
+`/opt/codex` with `/usr/bin/codex` and `/usr/bin/codex-code-mode-host`
+symlinks. The package is named `codex-cli` to avoid clashing with the upstream
+Homebrew cask `codex`; Scoop and Homebrew use the GitHub release assets. Its
+tracked history covers the 198 stable releases from `0.2.0` to `0.179.0` that
+have GitHub release assets.
+
+ChatGPT Desktop (the ChatGPT app that embeds Codex) has no versioned upstream
+URLs: CI reads the version from the remote `.deb` control file
+(`https://persistent.oaistatic.com/codex-app-prod/linux/deb/latest/...`) and
+mirrors the upstream `chatgpt` debs as
+`chatgpt_<version>_<arch>.deb`; macOS uses the upstream DMG and Windows the
+MSIX/Store packages.
+
+Hugging Face CLI (`huggingface_hub`) is packaged from PyPI wheels into
+`hf-cli_<version>_<arch>.deb`, bundling the Python dependencies for the target
+architecture under `/opt/hf-cli/site-packages` and exposing `/usr/bin/hf`
+(plus the legacy `huggingface-cli` alias). Its tracked history covers all PyPI
+stable releases (`0.0.1`–`2.8.0`); CI rebuilds it whenever PyPI gets a new
+stable release.
+
+Darkline is a rolling `dev` build from `anoma.ly/release/darkline/desktop/dev`;
+CI reads the version from the remote `.deb` control file and mirrors
+`darkline_<version>_<arch>.deb` for amd64/arm64.
+
+The Hugging Face repo mirrors only the `.deb` pool, at
+`pool/main/<letter>/<package>/<package>_<version>_<arch>.deb`. CI uploads it
+with `scripts/publish-hf.sh` (`HF_TOKEN` secret, `HF_REPO`/`HF_REPO_TYPE`
+variables). GitHub Pages serves the lightweight `index.html` and
+`apt-repo.gpg`; this avoids the GitHub Pages 1 GB and git 100 MiB file limits
+for large debs.
 
 ```bash
 bash scripts/backfill-history.sh   # discover versions + installer assets

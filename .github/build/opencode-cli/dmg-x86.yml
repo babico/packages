@@ -1,0 +1,4 @@
+format: dmg
+arch: x86
+suffix: opencode-darwin-x64.zip
+download_url: "https://opencode.ai/files/bin/${VERSION}/${SUFFIX}"

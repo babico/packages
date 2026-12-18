@@ -1,0 +1,17 @@
+name: codex-cli
+display: Codex CLI
+description: OpenAI Codex coding agent CLI
+homepage: https://github.com/openai/codex
+license: Apache-2.0
+maintainer: Personal Packages <hello@babico.name.tr>
+source: github
+repo: openai/codex
+pool_letter: c
+version_prefix: rust-v
+version_regex: "^[0-9]+[.][0-9]+[.][0-9]+$"
+asset_regex: "^codex-(package-)?(x86_64|aarch64)-(unknown-linux-musl[.]tar[.]gz|apple-darwin[.]tar[.]gz|pc-windows-msvc[.]exe[.]zip)$"
+dedupe_assets: true
+# Codex release packages are ~175-210 MB each, over git's 100 MiB limit;
+# CI rebuilds the .deb into the pool every run instead of committing it.
+ephemeral_pool: true
+publish_archs: amd64 arm64

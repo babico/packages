@@ -1,0 +1,5 @@
+format: deb
+arch: amd64
+suffix: opencode-desktop-linux-amd64.deb
+download_url: "https://opencode.ai/files/bin/${VERSION}/${SUFFIX}"
+pool_name: "opencode_${VERSION}_amd64.deb"
