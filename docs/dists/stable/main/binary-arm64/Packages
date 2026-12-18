@@ -1,15 +1,15 @@
 Package: chatgpt
-Version: 26.1215.22330
+Version: 26.1215.40051
 Architecture: arm64
 Maintainer: OpenAI <support@openai.com>
-Installed-Size: 1630301
+Installed-Size: 1630302
 Depends: libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.32.0), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.28), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libgcc-s1 (>= 4.5), libgdk-pixbuf-2.0-0 (>= 2.36.9), libgl1, libglib2.0-0 (>= 2.49.3), libglib2.0-bin, libgtk-3-0 (>= 3.9.10), libnotify4, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libpango-1.0-0 (>= 1.14.0), libssl3 (>= 3.0.0), libstdc++6 (>= 9), libtss2-esys-3.0.2-0 (>= 2.3.1), libtss2-mu0 (>= 3.0.1) | libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-tcti-device0 (>= 3.0.1), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.16), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, mesa-vulkan-drivers | vulkan-icd, xdg-utils, xz-utils
 Recommends: git
-Filename: pool/main/c/chatgpt/chatgpt_26.1215.22330_arm64.deb
-Size: 523573634
-MD5sum: e0f4ab1e2a8cecea0b165e1c0a947d37
-SHA1: 1b73bcfafb5afedeb9e30d574d62fc35867b0398
-SHA256: 2a214c4eb49e84d458c2db84827d355b1a5b2912698d321f298288c4de5e3a35
+Filename: pool/main/c/chatgpt/chatgpt_26.1215.40051_arm64.deb
+Size: 523691906
+MD5sum: 6a34880e984500e72898ce1e7cc83efb
+SHA1: a7d9604b3230b14fae5fe7fbdf31eae74ecded85
+SHA256: 993b81fc16820678bbb1361089cf37de50f87344ec46d5c218a064b490b16b26
 Section: utils
 Priority: optional
 Homepage: https://developers.openai.com/codex/app
@@ -23,26 +23,26 @@ Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Filename: pool/main/c/codex-cli/codex-cli_0.179.0_arm64.deb
 Size: 146633170
-MD5sum: 223acaf54d760ea454a76b2f563779f0
-SHA1: 54a85b9009d5a31f1982e6b489d32c8343074d88
-SHA256: 747995c2525b1ac2763ebd4912166cd57784e4857a5fa0dc5d024bcb67408eac
+MD5sum: ad6739c83ac020746db9ab1985ba4e3f
+SHA1: 692a4cd68c4dcef9c1bc5f453e22adce54299310
+SHA256: 374a905344e8fc486a325c21885de21bd0ad9a151c21511dae7ab9efa6efb380
 Section: utils
 Priority: optional
 Homepage: https://github.com/openai/codex
 Description: OpenAI Codex coding agent CLI
 
 Package: darkline
-Version: 0.0.0~dev.288-1
+Version: 0.0.0~dev.319-1
 Architecture: arm64
 Maintainer: Darkline maintainers <noreply@localhost>
-Installed-Size: 134778
-Depends: libc6 (>= 2.28), libgcc-s1
+Installed-Size: 181247
+Depends: libc6 (>= 2.34), libgcc-s1
 Recommends: libvulkan1, mesa-vulkan-drivers | nvidia-vulkan-icd, libwayland-client0, libxkbcommon0, libxkbcommon-x11-0, libfontconfig1, libx11-6, libx11-xcb1, libxcursor1, xdg-desktop-portal
-Filename: pool/main/d/darkline/darkline_0.0.0~dev.288-1_arm64.deb
-Size: 62482234
-MD5sum: 6fccd567ccd1c5e96b4e1ec50e5f5a9d
-SHA1: de6fa4b1c8f9384dc05a41776338e02447eac218
-SHA256: 328d53df4fc68ecf78dd329f1c42892ed478245fd10c55bf0b2607fdd44cdefc
+Filename: pool/main/d/darkline/darkline_0.0.0~dev.319-1_arm64.deb
+Size: 74831900
+MD5sum: 4c3a30b2aa320ba9789127a62373f923
+SHA1: 7154d3f3483f38c76427e97f8546305c8e261dc5
+SHA256: 1413c1c58bd18c93d1d9fa3f9794bad958007b83dd851ea8456cc8987975cb47
 Section: text
 Priority: optional
 Description: Fast PDF reader
@@ -151,10 +151,10 @@ Architecture: arm64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: python3
 Filename: pool/main/h/hf-cli/hf-cli_2.8.0_arm64.deb
-Size: 4967012
-MD5sum: 6ff2d6c6da14328be460f24409f53728
-SHA1: 36e9ddb66a66519eacb339b21dafb10ae5b11757
-SHA256: 0eb1cb3b6304990375f7cfb7b834c03528bacb0cc940038b347ff30e4966490a
+Size: 4967020
+MD5sum: 3a16a4fb86f0cb65605a82f0d12da795
+SHA1: 46381f3033a9646399a58c38b8a72998e6d4fedf
+SHA256: e27c938ff41e41e6a6e468af5f51cff2ebc8bdc8ac66663c8f0cbea201761e3c
 Section: utils
 Priority: optional
 Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
@@ -181,10 +181,10 @@ Depends: libc6
 Conflicts: opencode
 Replaces: opencode
 Filename: pool/main/o/opencode-cli/opencode-cli_2.6.4_arm64.deb
-Size: 103578982
-MD5sum: f11811f8b288eee07744764b0c4be3dd
-SHA1: bad229a745d80ae9f862e84a003b91ed6d51bb3a
-SHA256: 222ed6a19e80b3dcf2f48b5a952a3b410e5e1ff2bfcb71a9c3f4fbb618295910
+Size: 103578918
+MD5sum: b3a112dd7c45c94e78b2b55a7562804a
+SHA1: aafbe81437673d8f5e611e2274da3aff7d504619
+SHA256: 36fdbd91e9cfbd213b11935b2f5ffd2ff0daad916f7f305d0362d319651d8edc
 Section: utils
 Priority: optional
 Homepage: https://opencode.ai

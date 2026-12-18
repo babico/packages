@@ -1,16 +1,16 @@
 {
-    "version": "0.0.0~dev.288-1",
+    "version": "0.0.0~dev.319-1",
     "description": "Free, open-source native PDF viewer and editor",
     "homepage": "https://anoma.ly/darkline/",
     "license": "MIT",
     "architecture": {
         "64bit": {
             "url": "https://anoma.ly/release/darkline/desktop/dev/windows-x64-portable#/darkline.exe",
-            "hash": "86172e80cb85d7b16650de2a258d0218b4363fd7ffb609e92db8f6082165e997"
+            "hash": "389041365645bc44b6c916ca63763d2a75ea1e58dd33d3b57c7dc6f6422dadc9"
         },
         "arm64": {
             "url": "https://anoma.ly/release/darkline/desktop/dev/windows-arm64-portable#/darkline.exe",
-            "hash": "ab838dd861c5d7e01124c31474eeccdb94716a000151a11d2d0f6c80d4e0542d"
+            "hash": "8fffe44b48003b1d802a702f4a4e4fc71000286bfc61b4bd7a33dae5341083de"
         }
     },
     "bin": "darkline.exe"
