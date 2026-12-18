@@ -4,7 +4,7 @@ Architecture: armhf
 Maintainer: GitHub
 Installed-Size: 38313
 Depends: git
-Filename: pool/main/g/gh/gh_2.103.1_linux_armv6.deb
+Filename: pool/main/g/gh/gh_2.103.1_armhf.deb
 Size: 14278102
 MD5sum: bffc61863663da509b2ff2d53faa1ac7
 SHA1: 783d5cba26a59f6ac5526d36e98443a1f88f6511
@@ -20,7 +20,7 @@ Architecture: armhf
 Maintainer: GitHub
 Installed-Size: 38313
 Depends: git
-Filename: pool/main/g/gh/gh_2.103.2_linux_armv6.deb
+Filename: pool/main/g/gh/gh_2.103.2_armhf.deb
 Size: 14277692
 MD5sum: 1c726251a327134a4d7660b77f36dbdf
 SHA1: 014762868536ad27b190a06d14858baf18adc684
@@ -36,7 +36,7 @@ Architecture: armhf
 Maintainer: GitHub
 Installed-Size: 38313
 Depends: git
-Filename: pool/main/g/gh/gh_2.103.3_linux_armv6.deb
+Filename: pool/main/g/gh/gh_2.103.3_armhf.deb
 Size: 14278314
 MD5sum: 8d79c3b1078adb98a7cceef38878da5d
 SHA1: 50cba03561a87ec3fa27be62b9da4899b36e74b4
@@ -52,7 +52,7 @@ Architecture: armhf
 Maintainer: GitHub
 Installed-Size: 38313
 Depends: git
-Filename: pool/main/g/gh/gh_2.104.0_linux_armv6.deb
+Filename: pool/main/g/gh/gh_2.104.0_armhf.deb
 Size: 14256254
 MD5sum: 013acdf60b8f55f59656e4300e23539e
 SHA1: 8ea0639210e38bd4acf5a60ec66c1600d49714ef
@@ -68,7 +68,7 @@ Architecture: armhf
 Maintainer: GitHub
 Installed-Size: 38391
 Depends: git
-Filename: pool/main/g/gh/gh_2.105.0_linux_armv6.deb
+Filename: pool/main/g/gh/gh_2.105.0_armhf.deb
 Size: 14293468
 MD5sum: 52bd11103e3cf24ddebf7cd152dc3458
 SHA1: d96e62e12961f4cbaed3f591b2a33b6e12fefbad
@@ -84,7 +84,7 @@ Architecture: armhf
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, libpam0g, gstreamer1.0-pipewire, libatomic1
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.4.6-armv7-sciter.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.4.6_armhf.deb
 Size: 12405800
 MD5sum: 09e68ec0093c8f7b6877c6d8c311fd2a
 SHA1: 49069f954809bc42e41b3953b62b6956661e6335
@@ -100,7 +100,7 @@ Architecture: armhf
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, libpam0g, gstreamer1.0-pipewire, libatomic1
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.4.9-armv7-sciter.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.4.9_armhf.deb
 Size: 12658904
 MD5sum: 6e5ff3a4fa90b64801236d0871ae2576
 SHA1: d0dc144d21fdc051e480e9390cf38e8008a9124a
@@ -116,7 +116,7 @@ Architecture: armhf
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, gstreamer1.0-pipewire, libatomic1
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.5.0-armv7-sciter.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.5.0_armhf.deb
 Size: 14913220
 MD5sum: 2b3b39dbc27d175e22e3f12815b3c5a0
 SHA1: e257604888d359e3181d35d310ec9ffd6be7a7a1
@@ -132,7 +132,7 @@ Architecture: armhf
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, gstreamer1.0-pipewire, libatomic1
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.5.1-armv7-sciter.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.5.1_armhf.deb
 Size: 15238164
 MD5sum: c0ad8ae7cfef3eeddd6dbe9c45b408fe
 SHA1: 63e495c1f3eefd76cf8f232cf6e576bf768acaef
@@ -148,7 +148,7 @@ Architecture: armhf
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, gstreamer1.0-pipewire, libatomic1
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.5.3-armv7-sciter.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.5.3_armhf.deb
 Size: 15249564
 MD5sum: 38f21adb0c09c7b9a78c5adef6585df9
 SHA1: ef5cf730b5e9c3d7cd34556c3dd0b877d149fb08

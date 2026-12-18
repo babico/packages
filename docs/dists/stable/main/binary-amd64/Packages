@@ -18,13 +18,64 @@ Description: Apidog = Postman + Swagger + Mock + JMeter
 License: unknown
 Vendor: Apidog Team <support@apidog.com>
 
+Package: chatgpt
+Version: 26.1215.22330
+Architecture: amd64
+Maintainer: OpenAI <support@openai.com>
+Installed-Size: 1623211
+Depends: libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.32.0), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.28), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.36.9), libgl1, libglib2.0-0 (>= 2.49.3), libglib2.0-bin, libgtk-3-0 (>= 3.9.10), libnotify4, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libpango-1.0-0 (>= 1.14.0), libssl3 (>= 3.0.0), libstdc++6 (>= 9), libtss2-esys-3.0.2-0 (>= 2.3.1), libtss2-mu0 (>= 3.0.1) | libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-tcti-device0 (>= 3.0.1), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.16), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, mesa-vulkan-drivers | vulkan-icd, xdg-utils, xz-utils
+Recommends: git
+Filename: pool/main/c/chatgpt/chatgpt_26.1215.22330_amd64.deb
+Size: 538361818
+MD5sum: 8588c0b853d6f3dd82300e1538b19a99
+SHA1: ef5ae66e1fb6ea70df4ae23a16fc0de127ca4009
+SHA256: 68c9d606cca4a5e961b46f9014e2675012b8fa13d73d15761d7184db125e149a
+Section: utils
+Priority: optional
+Homepage: https://developers.openai.com/codex/app
+Description: ChatGPT by OpenAI
+ ChatGPT is an AI assistant from OpenAI.
+
+Package: codex-cli
+Version: 0.179.0
+Architecture: amd64
+Maintainer: Personal Packages <hello@babico.name.tr>
+Depends: libc6
+Filename: pool/main/c/codex-cli/codex-cli_0.179.0_amd64.deb
+Size: 146954304
+MD5sum: db2ecf375539c80c912388238cf064d9
+SHA1: b913f37a816ad03791384d0acf528a1539167c63
+SHA256: 5177fc784dd1a03cef5b81277cb1b98436bb83d0866dfc4ee9e1c328fd8f6942
+Section: utils
+Priority: optional
+Homepage: https://github.com/openai/codex
+Description: OpenAI Codex coding agent CLI
+
+Package: darkline
+Version: 0.0.0~dev.288-1
+Architecture: amd64
+Maintainer: Darkline maintainers <noreply@localhost>
+Installed-Size: 148497
+Depends: libc6 (>= 2.28), libgcc-s1
+Recommends: libvulkan1, mesa-vulkan-drivers | nvidia-vulkan-icd, libwayland-client0, libxkbcommon0, libxkbcommon-x11-0, libfontconfig1, libx11-6, libx11-xcb1, libxcursor1, xdg-desktop-portal
+Filename: pool/main/d/darkline/darkline_0.0.0~dev.288-1_amd64.deb
+Size: 65905194
+MD5sum: 6ab37c03dec01935e677f98eb75c0312
+SHA1: aba3bc92362f0fd3f8d8d302c6c4a5ef25d1a8bf
+SHA256: 46e2f37d852fbed21ed47d5fbf5a1e720daab856f298b3b7a0ea9acd26578ab4
+Section: text
+Priority: optional
+Description: Fast PDF reader
+ A native PDF reader with tabs, text selection, search and OCR, and darkline,
+ a command-line tool with JSON output for scripts.
+
 Package: gh
 Version: 2.103.0
 Architecture: amd64
 Maintainer: GitHub
 Installed-Size: 40533
 Depends: git
-Filename: pool/main/g/gh/gh_2.103.0_linux_amd64.deb
+Filename: pool/main/g/gh/gh_2.103.0_amd64.deb
 Size: 15103762
 MD5sum: 719c076d28218129e450fe792312a075
 SHA1: e768423df6e2d42a2ead6ca78959bc5b4d221b26
@@ -40,7 +91,7 @@ Architecture: amd64
 Maintainer: GitHub
 Installed-Size: 40533
 Depends: git
-Filename: pool/main/g/gh/gh_2.103.1_linux_amd64.deb
+Filename: pool/main/g/gh/gh_2.103.1_amd64.deb
 Size: 15104292
 MD5sum: dd47688e2788bfe45ff2d7a0ac3ce0af
 SHA1: c81f70edb0a3a5142d431e803677587dc87694d0
@@ -56,7 +107,7 @@ Architecture: amd64
 Maintainer: GitHub
 Installed-Size: 40533
 Depends: git
-Filename: pool/main/g/gh/gh_2.103.2_linux_amd64.deb
+Filename: pool/main/g/gh/gh_2.103.2_amd64.deb
 Size: 15104240
 MD5sum: 92d7b75145741c0c229e06b28d1e3aa6
 SHA1: b664a3b13b31141ae7ebee7b8e6ac95f7ef8a5ad
@@ -72,7 +123,7 @@ Architecture: amd64
 Maintainer: GitHub
 Installed-Size: 40533
 Depends: git
-Filename: pool/main/g/gh/gh_2.103.3_linux_amd64.deb
+Filename: pool/main/g/gh/gh_2.103.3_amd64.deb
 Size: 15105286
 MD5sum: 9bf91ade82efb5d87768c7c78b46001f
 SHA1: 3e1456b08fdbd4a045b0a7a025422aaf12d85e93
@@ -88,7 +139,7 @@ Architecture: amd64
 Maintainer: GitHub
 Installed-Size: 40545
 Depends: git
-Filename: pool/main/g/gh/gh_2.104.0_linux_amd64.deb
+Filename: pool/main/g/gh/gh_2.104.0_amd64.deb
 Size: 15077566
 MD5sum: 09c7d8a38d6e64a9d622c8bfc9f1ff0a
 SHA1: 7b808c6ca0c48f639140ecd8b82466cc11753e20
@@ -104,7 +155,7 @@ Architecture: amd64
 Maintainer: GitHub
 Installed-Size: 40663
 Depends: git
-Filename: pool/main/g/gh/gh_2.105.0_linux_amd64.deb
+Filename: pool/main/g/gh/gh_2.105.0_amd64.deb
 Size: 15121824
 MD5sum: 5daa4c71259698adf2f6e0f091183515
 SHA1: 36b38775e6d1d66f17f8faf4d3a0052a8776d640
@@ -114,13 +165,58 @@ Homepage: https://github.com/cli/cli
 Description: GitHub’s official command line tool.
 License: MIT
 
+Package: hf-cli
+Version: 2.8.0
+Architecture: amd64
+Maintainer: Personal Packages <hello@babico.name.tr>
+Depends: python3
+Filename: pool/main/h/hf-cli/hf-cli_2.8.0_amd64.deb
+Size: 5264616
+MD5sum: e9ce2f8c336e06e52feff61216072424
+SHA1: 8446159684a687378c94cdde1dee00a0e3aa3176
+SHA256: 263db514ff8d3ccf49c1d68cefd32e671f34ecafaf9d0bb686814239b08388d8
+Section: utils
+Priority: optional
+Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
+Description: Hugging Face Hub command-line interface
+
+Package: opencode
+Version: 2.6.4
+Architecture: amd64
+Maintainer: Anomaly <support@opencode.ai>
+Depends: libc6, libgcc-s1, libstdc++6, libasound2t64 | libasound2, libfontconfig1, libxkbcommon0, libwayland-client0, libx11-6, libnss3, libnspr4, libatk1.0-0t64 | libatk1.0-0, libatk-bridge2.0-0t64 | libatk-bridge2.0-0, libcups2t64 | libcups2, libdrm2, libdbus-1-3, libxcomposite1, libxdamage1, libxfixes3, libxrandr2, libgbm1, libpango-1.0-0, libcairo2
+Replaces: opencode
+Filename: pool/main/o/opencode/opencode_2.6.4_amd64.deb
+Size: 161131556
+MD5sum: 59b77ff0a63fcda964e5f2474cd4d990
+SHA1: 2c398e3b62ebb187490cd23f7e1941460217727a
+SHA256: a78c13757363e961c85a11ca5550fae7ded5f4aa62de9b7a8b9ec9a910b2c011
+Description: OpenCode native desktop client
+
+Package: opencode-cli
+Version: 2.6.4
+Architecture: amd64
+Maintainer: Personal Packages <hello@babico.name.tr>
+Depends: libc6
+Conflicts: opencode
+Replaces: opencode
+Filename: pool/main/o/opencode-cli/opencode-cli_2.6.4_amd64.deb
+Size: 105970094
+MD5sum: faec2a19867fd9aaa8a58aaeb850237e
+SHA1: 198bc69299b46147d378c69fd710a758ad5a5541
+SHA256: 86f5936222802e7ba3833aef0caa0e19120234f56a628e0f6115c370a49ce492
+Section: utils
+Priority: optional
+Homepage: https://opencode.ai
+Description: Open-source AI coding agent CLI
+
 Package: rustdesk
 Version: 1.4.6
 Architecture: amd64
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, libpam0g, gstreamer1.0-pipewire
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.4.6-x86_64.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.4.6_amd64.deb
 Size: 23130764
 MD5sum: 79fd067cda039f5d57b199a77b4ca5d5
 SHA1: 784679a7660110d0836b730d01471e618768d1a6
@@ -136,7 +232,7 @@ Architecture: amd64
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, libpam0g, gstreamer1.0-pipewire
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.4.8-x86_64.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.4.8_amd64.deb
 Size: 23358752
 MD5sum: aceb13fd922249cf495e6759ecafa244
 SHA1: 5166b0fcf96f9a77b8c6c8b562cbafde8f667223
@@ -152,7 +248,7 @@ Architecture: amd64
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, libpam0g, gstreamer1.0-pipewire
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.4.9-x86_64.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.4.9_amd64.deb
 Size: 23375776
 MD5sum: 62cd79b3c25f082422639306c3cfd10a
 SHA1: 7d2cc20e9c73feaff880806f29dcd84d48833b0e
@@ -168,7 +264,7 @@ Architecture: amd64
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, gstreamer1.0-pipewire
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.5.0-x86_64.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.5.0_amd64.deb
 Size: 24940796
 MD5sum: 106b0e89489b5dac583921b7d9db6f5a
 SHA1: 3adeca1f66e5c246ce464d1874653a879facd003
@@ -184,7 +280,7 @@ Architecture: amd64
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, gstreamer1.0-pipewire
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.5.1-x86_64.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.5.1_amd64.deb
 Size: 25337156
 MD5sum: 49ba3e49888cf0ad4f5d649782477ec3
 SHA1: 17d49997be71cc01a7dd75b9e44f999e89cac5f4
@@ -200,7 +296,7 @@ Architecture: amd64
 Maintainer: rustdesk <info@rustdesk.com>
 Depends: libgtk-3-0t64 | libgtk-3-0, libxcb-randr0, libxdo3 | libxdo4, libxfixes3, libxcb-shape0, libxcb-xfixes0, libasound2t64 | libasound2, libsystemd0, curl, libva2, libva-drm2, libva-x11-2, libgstreamer-plugins-base1.0-0, gstreamer1.0-pipewire
 Recommends: libayatana-appindicator3-1
-Filename: pool/main/r/rustdesk/rustdesk-1.5.3-x86_64.deb
+Filename: pool/main/r/rustdesk/rustdesk_1.5.3_amd64.deb
 Size: 25345980
 MD5sum: 413833f4614b745b63695cf9ea18c74f
 SHA1: a817c2623c5697aca7b032b6937279c5948c9cc0
