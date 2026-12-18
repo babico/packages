@@ -1,15 +1,15 @@
 Package: apidog
-Version: 2.8.56
+Version: 2.8.58
 Architecture: amd64
 Maintainer: Apidog Team <support@apidog.com>
-Installed-Size: 858812
+Installed-Size: 855764
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: pool/main/a/apidog/apidog_2.8.56_amd64.deb
-Size: 159519562
-MD5sum: 886205708326943557b170363ddc2aeb
-SHA1: 7d43d2ca10292240019bad69848bc19bceb63659
-SHA256: 2fc286b91b58e44876831c631fb9b1ccea067fbe481c58a18a056f59fae74693
+Filename: pool/main/a/apidog/apidog_2.8.58_amd64.deb
+Size: 156731302
+MD5sum: 526dc3260cbf8f5544e43ae82cbe2ddf
+SHA1: 36d29d0980012e4303e96ddbc942765b5baa7e07
+SHA256: c248a2e4e28b141ace5e8057f80a9d932d094670d1ef5adeb903a632bb272f4e
 Section: default
 Priority: optional
 Homepage: https://apidog.com/

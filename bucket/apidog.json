@@ -1,12 +1,12 @@
 {
-    "version": "2.8.56",
+    "version": "2.8.58",
     "description": "API design, development, and documentation platform",
     "homepage": "https://apidog.com",
     "license": "Freeware",
     "architecture": {
         "64bit": {
             "url": "https://file-assets.apidog.com/download/Apidog-windows-latest.zip",
-            "hash": "9abe00d507e07c0d31560a4c94aad26ab983848dce18eabe2281c33e9aa6064a"
+            "hash": "f019cd369ae542abb1abdd20374100b94fec18d30ef19d5227cd309dd2c18ee5"
         },
         "32bit": {
             "url": "https://file-assets.apidog.com/download/Apidog-win32-latest.zip",

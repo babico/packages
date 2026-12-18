@@ -6,14 +6,14 @@ class Apidog < Formula
   on_macos do
     on_arm do
       url "https://file-assets.apidog.com/download/Apidog-macOS-arm64-latest.zip"
-      sha256 "b8c35e3cf6f4ea059e84f1ba7caa72f55e4b9e6acdde30759594d4a9aa5a1d68"
+      sha256 "7035107a4740aa88f850be940f87741c90873df23ede8778b789dc200c8913f7"
     end
     on_intel do
       url "https://file-assets.apidog.com/download/Apidog-macOS-latest.zip"
-      sha256 "147c9a2e1efdf8c0fb0140526beff9f7077b280948eddbabd59df019390ac336"
+      sha256 "2f08651c416dfc4dbbbdffad66f86b48ee77e07a4e169297b3788ed2b52b1c83"
     end
 
-    version "2.8.56"
+    version "2.8.58"
 
     def install
       system "unzip", "-q", pkgfiles.first
@@ -32,10 +32,10 @@ class Apidog < Formula
     end
     on_intel do
       url "https://file-assets.apidog.com/download/Apidog-linux-deb-latest.zip"
-      sha256 "36715586c162602801923835dd2b75f155e27239dbab97be086d20e1468d17b5"
+      sha256 "45fa2eb3be2809ee3695c557adb68fd3d17d9caff2b409b460dab948c0ec597b"
     end
 
-    version "2.8.56"
+    version "2.8.58"
 
     def install
       system "unzip", "-q", pkgfiles.first
