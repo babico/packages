@@ -42,27 +42,27 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Filename: pool/main/c/codex-cli/codex-cli_0.179.0_amd64.deb
-Size: 146954346
-MD5sum: 5ae21ef21f50511c17197e379185531f
-SHA1: 2847238b542cc09c2fe7816b155a950743b04aa5
-SHA256: 3133e1a1d67992b175f6cf9304939768703ef48acd936b2434bbaab5265c55fa
+Size: 146954306
+MD5sum: 0dd8be7ef3f14bade6dba3884a7a254b
+SHA1: f34ba4f226af4799c955fece49fa77c860c3e918
+SHA256: 4989a98cc0459362b6165a5a81d2923ffdfda24efb6adcb7b5766c602e3f8b51
 Section: utils
 Priority: optional
 Homepage: https://github.com/openai/codex
 Description: OpenAI Codex coding agent CLI
 
 Package: darkline
-Version: 0.0.0~dev.319-1
+Version: 0.0.0~dev.330-1
 Architecture: amd64
 Maintainer: Darkline maintainers <noreply@localhost>
-Installed-Size: 196412
+Installed-Size: 201470
 Depends: libc6 (>= 2.34), libgcc-s1
 Recommends: libvulkan1, mesa-vulkan-drivers | nvidia-vulkan-icd, libwayland-client0, libxkbcommon0, libxkbcommon-x11-0, libfontconfig1, libx11-6, libx11-xcb1, libxcursor1, xdg-desktop-portal
-Filename: pool/main/d/darkline/darkline_0.0.0~dev.319-1_amd64.deb
-Size: 74856844
-MD5sum: 1db39a0ff04b5efc376c66628cd3e547
-SHA1: d9a751ea0acb112438a5a6af2bfed5efa223f560
-SHA256: cb529af71894a72b35218a3401038641e34d556c3353d843ff4da7298edef901
+Filename: pool/main/d/darkline/darkline_0.0.0~dev.330-1_amd64.deb
+Size: 76606260
+MD5sum: ccded2809f7d021f58dfc7a25bbe6e5d
+SHA1: cdb4751f633d679d402ad8bdacc57d0093178909
+SHA256: 3d814c3dcd84e07e606bbdbbf845a84b35d2207528c855e40aec7dc7c44c52df
 Section: text
 Priority: optional
 Description: Fast PDF reader
@@ -171,10 +171,10 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: python3
 Filename: pool/main/h/hf-cli/hf-cli_2.8.0_amd64.deb
-Size: 5264640
-MD5sum: 3f139ac3479aefd4fe9593fc79460b71
-SHA1: f51210dc9874a33964c60e8cafa9f6e8cb3cded2
-SHA256: 59a403c702831e3326eb422e68754599ef7729a4b405df00b13cd043f2f8c5c2
+Size: 5265236
+MD5sum: 7ef042ea3b8903668316b2832d976e5e
+SHA1: 023b259ca797fa93aff37229b00e9e43aa311623
+SHA256: 13aeb20930c44a86779e42f15f0eb58e8bec4d319bc9b7b6e3c67f2c4ae4121c
 Section: utils
 Priority: optional
 Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
@@ -201,10 +201,10 @@ Depends: libc6
 Conflicts: opencode
 Replaces: opencode
 Filename: pool/main/o/opencode-cli/opencode-cli_2.6.4_amd64.deb
-Size: 105969946
-MD5sum: 2d2a0409e50d626fea3511aa0238633b
-SHA1: f84a39802d1b093ebda830ec5c73d912a477a3d9
-SHA256: d2ba22129a2ed0d05a6dee766a55aaded287d8cd54de67ddd7b00250bb5ef162
+Size: 105969962
+MD5sum: 898e7dc81cb8b51a280269329c59a1ef
+SHA1: 4fc05a2ab13763ccbf9e15f24e834d588294f4c2
+SHA256: 80239cd18fb32898a3ff75fc6caf5be0c8c7dbb40f2cad4a075b55a42a750ec6
 Section: utils
 Priority: optional
 Homepage: https://opencode.ai
