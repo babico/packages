@@ -42,10 +42,10 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Filename: pool/main/c/codex-cli/codex-cli_0.179.0_amd64.deb
-Size: 146954314
-MD5sum: caf25c0c263b5512ea0f353057b593e5
-SHA1: f209d0ada417e73ec6627c58cfa4f7a42f7da0bd
-SHA256: aa848418aba819b068f86ada0c1308aa372b3281ce7165d265a36f995140eeda
+Size: 146954324
+MD5sum: 0721f7dcd825f1bc5a4f8f812c2a9345
+SHA1: 2577418d428e6648fe305584ac80f31f875395ab
+SHA256: 23d525da3f46901a63957cd895b6cc75b1bc08e6bb59d8cf23de20b526ad091d
 Section: utils
 Priority: optional
 Homepage: https://github.com/openai/codex
@@ -171,40 +171,40 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: python3
 Filename: pool/main/h/hf-cli/hf-cli_2.8.0_amd64.deb
-Size: 5265240
-MD5sum: d1e9e23279f1eee078b2b85504fe1143
-SHA1: 9fe563c2649693c34c4064722352e4e2e1858ec4
-SHA256: f85b82018734328d3dd0ed69c90f3a4df734ee64f099eb53647d7a5cabfaaa83
+Size: 5265264
+MD5sum: e7cd7b7e742f0f414e0f22d68fa12ac1
+SHA1: 8e4d909d04ba39af4f4fbf8a8ed6048828a1b311
+SHA256: 9075919e1f19e474218cb8cf222944cfd189a2411dbc4647d14f7e60071356dd
 Section: utils
 Priority: optional
 Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
 Description: Hugging Face Hub command-line interface
 
 Package: opencode
-Version: 2.6.5
+Version: 2.6.6
 Architecture: amd64
 Maintainer: Anomaly <support@opencode.ai>
 Depends: libc6, libgcc-s1, libstdc++6, libasound2t64 | libasound2, libfontconfig1, libxkbcommon0, libwayland-client0, libx11-6, libnss3, libnspr4, libatk1.0-0t64 | libatk1.0-0, libatk-bridge2.0-0t64 | libatk-bridge2.0-0, libcups2t64 | libcups2, libdrm2, libdbus-1-3, libxcomposite1, libxdamage1, libxfixes3, libxrandr2, libgbm1, libpango-1.0-0, libcairo2
 Replaces: opencode
-Filename: pool/main/o/opencode/opencode_2.6.5_amd64.deb
-Size: 161918780
-MD5sum: 492b2d207ba8c82361d9b9fa5a8e5d53
-SHA1: 9d8eb30d011fae47b6e9890a90354c539b90ab16
-SHA256: 560b1c5be8e11e9564a8a824bd5def0e96f0cec218bbd4b1e8203055ade458a0
+Filename: pool/main/o/opencode/opencode_2.6.6_amd64.deb
+Size: 162152848
+MD5sum: d5f20219cd8583512e82455d82e047f9
+SHA1: 96ac86b4cb847c1c80c53fb80ecde24e36d74290
+SHA256: be39967703c866ae75b9fe7cb30be967316b3bba93a506536f5f57f13e3fc98a
 Description: OpenCode native desktop client
 
 Package: opencode-cli
-Version: 2.6.5
+Version: 2.6.6
 Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Conflicts: opencode
 Replaces: opencode
-Filename: pool/main/o/opencode-cli/opencode-cli_2.6.5_amd64.deb
-Size: 106612438
-MD5sum: 2b194ec279c30b693656967cb32c9218
-SHA1: a1d6fc339ff7410906d2c1671c978e3e10a5edc6
-SHA256: 9e57813e5bdf2707d7a18dbf09837997057e338e926722d0942b5da3c314a650
+Filename: pool/main/o/opencode-cli/opencode-cli_2.6.6_amd64.deb
+Size: 107058008
+MD5sum: b524c208ac6fb7993aced6071a57b302
+SHA1: e49795ac378702078e4149fc6cbe0a81e2d33d0f
+SHA256: bd7e62d1eca21b3bd999fbb7c1d255dd083c719f7750240b81bed70b135fdc10
 Section: utils
 Priority: optional
 Homepage: https://opencode.ai
