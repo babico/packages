@@ -22,10 +22,10 @@ Architecture: arm64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Filename: pool/main/c/codex-cli/codex-cli_0.179.0_arm64.deb
-Size: 146633172
-MD5sum: d876b26e60ee3296ab0089c2347e3e79
-SHA1: 29535351e80137adddeff02ebbfcc000db070c9d
-SHA256: 3b68e9cd88dcc0c0019acb77b57ddbc73ff140152c33144a48b4e712562bfce0
+Size: 146633166
+MD5sum: d0c590230649d01999e0a6a08a81f687
+SHA1: c806440bac0bf7251d486db5264bfe5e165fa6cc
+SHA256: 2218ff8b26382b6a17e7980b52de98759849d80dbd9e3e2720b30180f7f63b59
 Section: utils
 Priority: optional
 Homepage: https://github.com/openai/codex
@@ -151,10 +151,10 @@ Architecture: arm64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: python3
 Filename: pool/main/h/hf-cli/hf-cli_2.8.0_arm64.deb
-Size: 4967324
-MD5sum: ca8cad321f2f2f67051177bddbbc6a3b
-SHA1: 96be556ca8450ad964eacb67455e716487ae519c
-SHA256: 40fb40b8592443d73db9d8ca7f554447be2dc8619249180ce3481bd2a0199a6e
+Size: 4967360
+MD5sum: 818fe2fcab83581bb13666d8093be9ac
+SHA1: 35e9cdd347f9d1e7abba3e5fde39a10f1c78b4e5
+SHA256: da7fd05624f28f657a126cbb844180f0200bcf65054085b9ca18777e1b22243b
 Section: utils
 Priority: optional
 Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
@@ -181,10 +181,10 @@ Depends: libc6
 Conflicts: opencode
 Replaces: opencode
 Filename: pool/main/o/opencode-cli/opencode-cli_2.6.6_arm64.deb
-Size: 104666514
-MD5sum: a95d589741f9aac4da8a9c63e1717dc2
-SHA1: c7d94960f4e6ab550647b1046484b1fe8f0d541e
-SHA256: 2a83e61d804bc917966a49180f1a758559e34f5c0ecd419887ebfa04e82c93e1
+Size: 104666512
+MD5sum: c796dbaa5bb3416ce3879488e3f805c0
+SHA1: 071052c23577fd621faf9a31043ae222f4e0649f
+SHA256: 57eda80ec8b89d9975379507825b157475b3060375917a1796662cba6ec24e05
 Section: utils
 Priority: optional
 Homepage: https://opencode.ai
