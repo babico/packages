@@ -19,17 +19,17 @@ License: unknown
 Vendor: Apidog Team <support@apidog.com>
 
 Package: chatgpt
-Version: 26.1215.41732
+Version: 26.1215.61830
 Architecture: amd64
 Maintainer: OpenAI <support@openai.com>
-Installed-Size: 1623334
+Installed-Size: 1623170
 Depends: libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.32.0), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.28), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.36.9), libgl1, libglib2.0-0 (>= 2.49.3), libglib2.0-bin, libgtk-3-0 (>= 3.9.10), libnotify4, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libpango-1.0-0 (>= 1.14.0), libssl3 (>= 3.0.0), libstdc++6 (>= 9), libtss2-esys-3.0.2-0 (>= 2.3.1), libtss2-mu0 (>= 3.0.1) | libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-tcti-device0 (>= 3.0.1), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.16), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, mesa-vulkan-drivers | vulkan-icd, xdg-utils, xz-utils
 Recommends: git
-Filename: pool/main/c/chatgpt/chatgpt_26.1215.41732_amd64.deb
-Size: 538519154
-MD5sum: 871a597504019260bc7649650ac68d96
-SHA1: 57044a4ab95646a2bf11ca01d6bd66bc18ca479d
-SHA256: 35f490c7ccc48228f34078d1f226149cd768b306c2015d8e0538b11101041ba1
+Filename: pool/main/c/chatgpt/chatgpt_26.1215.61830_amd64.deb
+Size: 538236458
+MD5sum: 56e345eb230627837a5d54b840d83033
+SHA1: 94b1c2bcaa03767e9aee9e771bf38cd9939b1d29
+SHA256: 0edff850da88f41c8d493f2dd75d4db0c87f967cb7a2a2c52f1b575ff1ecfafc
 Section: utils
 Priority: optional
 Homepage: https://developers.openai.com/codex/app
@@ -42,10 +42,10 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Filename: pool/main/c/codex-cli/codex-cli_0.179.0_amd64.deb
-Size: 146954300
-MD5sum: de004ff8a876f8625589a4b306fc2479
-SHA1: f140cc561e5aecd3ec920b3752ce9fd48c1a4c12
-SHA256: 518c881a923d3888ede701969aeb7646bca2ffdbdfc74074e273d291bc0526c4
+Size: 146954302
+MD5sum: ee8dd0c64d9757d579bf7e3778a14bc5
+SHA1: c9b697f864a644b7d9ec46bc7ca94e97ef328c59
+SHA256: 5ef9ccfa501365809362697db8a6a6ab0a5e0b61df0050a5010716002b1b720f
 Section: utils
 Priority: optional
 Homepage: https://github.com/openai/codex
@@ -171,10 +171,10 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: python3
 Filename: pool/main/h/hf-cli/hf-cli_2.8.0_amd64.deb
-Size: 5265316
-MD5sum: cb6b15d08c6ee656fd2bfd0a55ac8ed1
-SHA1: 4b923d2635a413432655dc792dc61525e71ecb22
-SHA256: 95370386cdeab040e2bccc3c9d742a863cd4cd0c12ab1275aab09e768dca3ec3
+Size: 5265252
+MD5sum: b2452bf3144f0c2191000a468d7d4d68
+SHA1: 10b8791b8c9052b07962030b83c20f44b2971f77
+SHA256: 64f63dd0104f2b0d9345def096d08fd0310c446f5e32ac2e509a50df11ab9690
 Section: utils
 Priority: optional
 Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
@@ -201,10 +201,10 @@ Depends: libc6
 Conflicts: opencode
 Replaces: opencode
 Filename: pool/main/o/opencode-cli/opencode-cli_2.6.6_amd64.deb
-Size: 107057988
-MD5sum: b80fcc8671c40cdbf28cf6fab4b1524c
-SHA1: 30c1d9639c7654c676b25019cd1ff0d32a883a5e
-SHA256: 979732cbb3d9e61474c0e73469e125b319dff608cdef07f78f292c44939becf6
+Size: 107058022
+MD5sum: 1aa347d461fb8d78fdf9345685fb7671
+SHA1: 16942814ba1624158318b1ed06d3b208e40669cd
+SHA256: 2b1ebcf92b1ad1bd0e794de27263861ad29018a28b6f50aa4ca86241c4840020
 Section: utils
 Priority: optional
 Homepage: https://opencode.ai
