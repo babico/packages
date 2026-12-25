@@ -1,15 +1,15 @@
 Package: apidog
-Version: 2.8.58
+Version: 2.8.59
 Architecture: amd64
 Maintainer: Apidog Team <support@apidog.com>
 Installed-Size: 855764
 Depends: libgtk-3-0, libnotify4, libnss3, libxss1, libxtst6, xdg-utils, libatspi2.0-0, libuuid1, libsecret-1-0
 Recommends: libappindicator3-1
-Filename: pool/main/a/apidog/apidog_2.8.58_amd64.deb
-Size: 156731302
-MD5sum: 526dc3260cbf8f5544e43ae82cbe2ddf
-SHA1: 36d29d0980012e4303e96ddbc942765b5baa7e07
-SHA256: c248a2e4e28b141ace5e8057f80a9d932d094670d1ef5adeb903a632bb272f4e
+Filename: pool/main/a/apidog/apidog_2.8.59_amd64.deb
+Size: 156732866
+MD5sum: b4a74ea7cf9ceceef3c2b92aa824fac1
+SHA1: 2673faa2e8e10d950534a2a6ec94042fc0090d14
+SHA256: dda7affa645672661675d06d81ffa0aeea032948a84c67ce47b9f6432a58b22b
 Section: default
 Priority: optional
 Homepage: https://apidog.com/
@@ -42,10 +42,10 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Filename: pool/main/c/codex-cli/codex-cli_0.180.0_amd64.deb
-Size: 148196506
-MD5sum: 751b2726668fda95fe4cc5f740fa02fa
-SHA1: 372964877e4c46a7cbeb8022c439f2becf4c4b9b
-SHA256: a683d0276865dfbfd73f56f4e810bf94e0e775c8ff838dcae43d6985d43024b8
+Size: 148196490
+MD5sum: b4d628807f8cd1947998c1502d01e03b
+SHA1: 441fe6bd7d39a899e9e1825d3451995e42f279d2
+SHA256: ce03b90ba48fee440cd937cea08e80402c367fee262f6b7414932aa2218ca50b
 Section: utils
 Priority: optional
 Homepage: https://github.com/openai/codex
@@ -171,10 +171,10 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: python3
 Filename: pool/main/h/hf-cli/hf-cli_2.8.0_amd64.deb
-Size: 5266120
-MD5sum: 9887c8aa35f9b410c7dcf01b09999083
-SHA1: 7e216f28075120e29dde64184726d28111802402
-SHA256: 8b2de9c212773a2a5806eaabf7310cfbbd9c33217700a5ccbac3c863b27513ef
+Size: 5266144
+MD5sum: 0645628b2be6843b08847b16cc08f391
+SHA1: f18e3a09cd841b73787561239d331da6062930fd
+SHA256: a5c6b1362ffc387321ca9ddb0d67ef272385b7a5f8b0e6481593e5f2634f813f
 Section: utils
 Priority: optional
 Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
@@ -201,10 +201,10 @@ Depends: libc6
 Conflicts: opencode
 Replaces: opencode
 Filename: pool/main/o/opencode-cli/opencode-cli_2.6.7_amd64.deb
-Size: 106546000
-MD5sum: 475cbe0a6e37883335ab7538267504c8
-SHA1: 2ff6d769fc3d0c8a62b82b4bfc1034517dd06aa7
-SHA256: a4eb3ba351b6e33c22cf75c1d987a02d9b9731edbf6a3168c4e8761592c0a6db
+Size: 106546072
+MD5sum: cfb930add80b9b8c49ee50e5c823f085
+SHA1: 34ef9ccd7cdd48a3323a42198c821b358631816d
+SHA256: ba3d1f01d2c36a0afd48d051b562c727f53330445f484a813f4606722f6c100d
 Section: utils
 Priority: optional
 Homepage: https://opencode.ai
