@@ -5,15 +5,15 @@ class Opencode < Formula
 
   on_macos do
     on_arm do
-      url "https://opencode.ai/files/bin/2.6.7/opencode-desktop-mac-arm64.zip"
-      sha256 "a285b0b404f34ae25abd31855878fc21e727af3785dc80cb9e7d37903834a8ac"
+      url "https://opencode.ai/files/bin/2.7.0/opencode-desktop-mac-arm64.zip"
+      sha256 "0b5defbacda6f0abb482a9ccf1f2aa725c3ea67c844f8ee4072634884bb1beee"
     end
     on_intel do
-      url "https://opencode.ai/files/bin/2.6.7/opencode-desktop-mac-x64.zip"
-      sha256 "d6fe61a87eb99a2925c1bf6d8b183c7bdd441b9166757788aebcff29b02ebcbb"
+      url "https://opencode.ai/files/bin/2.7.0/opencode-desktop-mac-x64.zip"
+      sha256 "87459f93e78ae2b2b8e12e3eae506417eb52efdc52ad6ae9b7b64bfcf2549baf"
     end
 
-    version "2.6.7"
+    version "2.7.0"
 
     def install
       system "unzip", "-q", pkgfiles.first
@@ -24,15 +24,15 @@ class Opencode < Formula
 
   on_linux do
     on_arm do
-      url "https://opencode.ai/files/bin/2.6.7/opencode-desktop-linux-arm64.deb"
-      sha256 "cc5722fa87ee6aadd6cab9f82905b7421f2409261ece9bf587d545bb93f4ffc5"
+      url "https://opencode.ai/files/bin/2.7.0/opencode-desktop-linux-arm64.deb"
+      sha256 "665905a35e84307d78c10a4394229742fde87798d0ad07b03d7063121d724573"
     end
     on_intel do
-      url "https://opencode.ai/files/bin/2.6.7/opencode-desktop-linux-amd64.deb"
-      sha256 "f328f3c9c6653a03705f5e2eb962e98198183f3320816abe133cd9c8b94b0d0e"
+      url "https://opencode.ai/files/bin/2.7.0/opencode-desktop-linux-amd64.deb"
+      sha256 "91dabb70d54d4887b5c7f693d7dcdf5ecae32eb41dcb1ee5bc9e5fbbcd4bfc77"
     end
 
-    version "2.6.7"
+    version "2.7.0"
 
     def install
       system "dpkg", "-x", pkgfiles.first, "."
