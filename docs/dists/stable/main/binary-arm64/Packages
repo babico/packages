@@ -22,10 +22,10 @@ Architecture: arm64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Filename: pool/main/c/codex-cli/codex-cli_0.180.0_arm64.deb
-Size: 147347900
-MD5sum: c1094af40a5b02db1da43e53e53eef54
-SHA1: 4e7db84a411091d83d5d3f899a56b614a3d026ad
-SHA256: a5d9be82af2ca4140d00d99833960e469e1ad8ad1d9e49155b4bc13de29e4532
+Size: 147347892
+MD5sum: a70174d40c5527a857f5f15f5eda2621
+SHA1: 56aa0cba51f15a78f6e050e7ab6d77286b661395
+SHA256: b640ae323dbf7869cae186b9fb37148fe18e0683a0efcd7f70967b0125248bf7
 Section: utils
 Priority: optional
 Homepage: https://github.com/openai/codex
@@ -146,15 +146,15 @@ Description: GitHub’s official command line tool.
 License: MIT
 
 Package: hf-cli
-Version: 2.8.0
+Version: 2.9.0
 Architecture: arm64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: python3
-Filename: pool/main/h/hf-cli/hf-cli_2.8.0_arm64.deb
-Size: 4968588
-MD5sum: eeb4e3a15a5d2be28655283e49afb5f2
-SHA1: 3722d59823c636bbe30e8deef96fc88da7d17a14
-SHA256: b662eb25c62f0785aa85cb4077cfcb231cbbaeb41b4f3efa66aa8e25c69b4035
+Filename: pool/main/h/hf-cli/hf-cli_2.9.0_arm64.deb
+Size: 4974140
+MD5sum: 38326006d82a2ec295395e505d469256
+SHA1: 5147af0c8b23ee39419a29d73d187e03fb240757
+SHA256: d50becd126cbec6934f3f505be9fa689fc94a35f2b9149f9e3704ca807541984
 Section: utils
 Priority: optional
 Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
@@ -181,10 +181,10 @@ Depends: libc6
 Conflicts: opencode
 Replaces: opencode
 Filename: pool/main/o/opencode-cli/opencode-cli_2.7.0_arm64.deb
-Size: 105269194
-MD5sum: 8f3fa619a9f094862568b587061d0520
-SHA1: 373c8981a7578f1ea5d31da30bd1b9b2f2259204
-SHA256: 3d2176018d3f1bcbb742a687f54ac3e7b493253cfc2feff4f12e9745e61a15aa
+Size: 105269300
+MD5sum: 40bad4f76b0ef44cb56513cb5106b5fd
+SHA1: 1fea4fb378fe3af92cfc2e8014ac79b163f4a6ff
+SHA256: 06bc4e8761368ebc39ee9f1a0ab8f6626410a7fd6dd112f96c1cc5266ffde94d
 Section: utils
 Priority: optional
 Homepage: https://opencode.ai
