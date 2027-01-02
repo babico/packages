@@ -1,0 +1,4 @@
+format: dmg
+arch: arm
+suffix: macos-universal.zip
+download_url: "https://github.com/karyalabs/matty/releases/download/v${VERSION}/Matty-${VERSION}-macos-universal.zip"

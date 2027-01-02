@@ -47,7 +47,8 @@ github_history() {
     jq -c --argjson targets "$targets" --arg prefix "$prefix" \
       --arg vregex "$vregex" --arg aregex "$aregex" --arg dedupe "$dedupe" '
       def cpu($n):
-        if ($n | test("aarch64|arm64"; "i")) then "arm64"
+        if ($n | test("universal"; "i")) then "universal"
+        elif ($n | test("aarch64|arm64"; "i")) then "arm64"
         elif ($n | test("armv[0-9]|armhf|arm"; "i")) then "armhf"
         elif ($n | test("x86_64|amd64|x64"; "i")) then "amd64"
         elif ($n | test("i386|i686|386|x86"; "i")) then "i386"
@@ -58,7 +59,7 @@ github_history() {
         elif (($n | test("\\.(exe|msi)$"; "i")) or (($n | test("\\.zip$"; "i")) and ($n | test("win"; "i"))))
           then {os: "windows", cpu: cpu($n), url: $url, name: $n}
         elif (($n | test("\\.(dmg|pkg)$"; "i")) or (($n | test("\\.(zip|tar\\.gz)$"; "i")) and ($n | test("mac|darwin|osx"; "i"))))
-          then {os: "macos", cpu: cpu($n), url: $url, name: $n}
+          then {os: "macos", cpu: (cpu($n) // "universal"), url: $url, name: $n}
         else null end;
       def asset_rank($a):
         if $a.os == "windows" then

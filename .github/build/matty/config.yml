@@ -1,0 +1,16 @@
+name: matty
+display: Matty
+description: Native Mattermost desktop client
+homepage: https://karyalabs.dev/matty/
+license: MIT
+maintainer: Personal Packages <hello@babico.name.tr>
+source: github
+repo: karyalabs/matty
+pool_letter: m
+version_prefix: v
+version_regex: "^[0-9]+[.][0-9]+[.][0-9]+$"
+asset_regex: "^(matty_[0-9.]+_amd64[.]deb|Matty-[0-9.]+-x86_64[.]msi|Matty-[0-9.]+[.]dmg)$"
+# The upstream .deb is ~28 MB; CI refreshes it into the pool every run instead
+# of committing it. Historical binaries live in the Hugging Face pool.
+ephemeral_pool: true
+publish_archs: amd64

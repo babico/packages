@@ -1,0 +1,5 @@
+format: deb
+arch: amd64
+suffix: amd64.deb
+download_url: "https://github.com/karyalabs/matty/releases/download/v${VERSION}/matty_${VERSION}_amd64.deb"
+pool_name: "matty_${VERSION}_amd64.deb"

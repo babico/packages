@@ -1,0 +1,13 @@
+{
+    "version": "1.8.1",
+    "description": "Native Mattermost desktop client",
+    "homepage": "https://karyalabs.dev/matty/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/karyalabs/matty/releases/download/v1.8.1/Matty-1.8.1-windows-x86_64.zip",
+            "hash": "c3ba6abc19902891d758203b1dcf4b96b6ba67fcc4ac125ab4f71d9157d954bf"
+        }
+    },
+    "bin": "matty.exe"
+}

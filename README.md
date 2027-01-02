@@ -18,6 +18,7 @@ its Linux / Windows / macOS installers, grouped by CPU architecture.
 | [ChatGPT Desktop (Codex)](https://developers.openai.com/codex/app) | amd64, arm64 | — | universal (cask) |
 | [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/guides/cli) | amd64, arm64 | — | — |
 | [Darkline](https://anoma.ly/darkline/) | amd64, arm64 | amd64, arm64 | universal (cask) |
+| [Matty](https://karyalabs.dev/matty/) | amd64 | amd64 | universal (macOS), amd64 (Linux) |
 
 ---
 
@@ -39,7 +40,7 @@ sudo apt update
 ### Install
 
 ```bash
-sudo apt install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli codex-cli chatgpt hf-cli darkline
+sudo apt install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli codex-cli chatgpt hf-cli darkline matty
 ```
 
 ### Install specific version
@@ -70,7 +71,7 @@ echo "deb [trusted=yes] https://huggingface.co/datasets/babico/packages/resolve/
 
 ```bash
 scoop bucket add personal https://github.com/babico/packages
-scoop install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli codex-cli darkline
+scoop install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli codex-cli darkline matty
 ```
 
 ---
@@ -79,7 +80,7 @@ scoop install rustdesk mattermost-desktop tixati gh apidog opencode opencode-cli
 
 ```bash
 brew tap babico/packages
-brew install rustdesk mattermost-desktop gh apidog opencode opencode-cli codex-cli    # macOS + Linux
+brew install rustdesk mattermost-desktop gh apidog opencode opencode-cli codex-cli matty    # macOS + Linux
 brew install tixati                                   # Linux only
 brew install --cask darkline chatgpt                  # macOS apps
 ```
@@ -216,6 +217,13 @@ architecture under `/opt/hf-cli/site-packages` and exposing `/usr/bin/hf`
 (plus the legacy `huggingface-cli` alias). Its tracked history covers all PyPI
 stable releases (`0.0.1`–`2.8.0`); CI rebuilds it whenever PyPI gets a new
 stable release.
+
+Matty is a native Mattermost desktop client (`karyalabs/matty`) for Linux,
+Windows and macOS. CI mirrors the upstream `matty_<version>_amd64.deb` into
+the pool, Scoop uses the portable Windows zip, and the Homebrew formula
+installs the universal macOS app plus the Linux amd64 `.deb`. Its tracked
+history covers the 15 stable releases (`1.0.0`–`1.8.1`) with per-platform
+assets.
 
 Darkline is a rolling `dev` build from `anoma.ly/release/darkline/desktop/dev`;
 CI reads the version from the remote `.deb` control file and mirrors

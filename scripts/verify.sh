@@ -78,6 +78,7 @@ grep -q 'id="app-codex-cli"' docs/index.html || fail "codex-cli panel missing fr
 grep -q 'id="app-chatgpt"' docs/index.html || fail "chatgpt panel missing from index"
 grep -q 'id="app-hf-cli"' docs/index.html || fail "hf-cli panel missing from index"
 grep -q 'id="app-darkline"' docs/index.html || fail "darkline panel missing from index"
+grep -q 'id="app-matty"' docs/index.html || fail "matty panel missing from index"
 grep -q '<th scope="col">Installers by platform</th>' docs/index.html || fail "install column missing"
 [ "$(grep -c 'class="vrow' docs/index.html)" -gt 0 ] || fail "no version rows in index"
 ok "index.html"
