@@ -233,9 +233,10 @@ sha256. `scripts/backfill-darkline-history.py` reconstructs the version/asset
 history from Darkline's public release workflow logs, covering all 51
 successful dev builds (`0.0.0~dev.9-1`–`0.0.0~dev.288-1`).
 
-The Hugging Face repo mirrors only the `.deb` pool, at
-`pool/main/<letter>/<package>/<package>_<version>_<arch>.deb`. CI uploads it
-with `scripts/publish-hf.sh` (`HF_TOKEN` secret, `HF_REPO`/`HF_REPO_TYPE`
+The Hugging Face repo hosts the full APT repository: the `.deb` pool at
+`pool/main/<letter>/<package>/<package>_<version>_<arch>.deb`, the signed
+`dists/stable/` index and `apt-repo.gpg`. CI uploads all of them with
+`scripts/publish-hf.sh` (`HF_TOKEN` secret, `HF_REPO`/`HF_REPO_TYPE`
 variables). GitHub Pages serves the lightweight `index.html` and
 `apt-repo.gpg`; this avoids the GitHub Pages 1 GB and git 100 MiB file limits
 for large debs. Local backfill workers share a flock-protected commit journal

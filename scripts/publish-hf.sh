@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# publish-hf.sh — mirror the .deb pool to a Hugging Face repo (pool/main/...).
+# publish-hf.sh — publish the APT repo (pool, dists and key) to Hugging Face.
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -25,8 +25,16 @@ if ! command -v hf >/dev/null 2>&1; then
   fi
 fi
 
-echo "==> Publishing .deb pool to Hugging Face ($HF_REPO_TYPE:$HF_REPO)..."
+echo "==> Publishing APT repo to Hugging Face ($HF_REPO_TYPE:$HF_REPO)..."
 hf upload "$HF_REPO" "$ROOT/docs/pool" pool \
   --repo-type "$HF_REPO_TYPE" \
   --commit-message "chore: update packages"
+hf upload "$HF_REPO" "$ROOT/docs/dists" dists \
+  --repo-type "$HF_REPO_TYPE" \
+  --commit-message "chore: update packages"
+if [ -f "$ROOT/docs/apt-repo.gpg" ]; then
+  hf upload "$HF_REPO" "$ROOT/docs/apt-repo.gpg" apt-repo.gpg \
+    --repo-type "$HF_REPO_TYPE" \
+    --commit-message "chore: update packages"
+fi
 echo "==> Hugging Face publish complete."
