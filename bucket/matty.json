@@ -9,5 +9,11 @@
             "hash": "c3ba6abc19902891d758203b1dcf4b96b6ba67fcc4ac125ab4f71d9157d954bf"
         }
     },
-    "bin": "matty.exe"
+    "bin": "matty.exe",
+    "shortcuts": [
+        [
+            "matty.exe",
+            "Matty"
+        ]
+    ]
 }
