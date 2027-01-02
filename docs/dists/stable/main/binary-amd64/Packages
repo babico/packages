@@ -19,17 +19,17 @@ License: unknown
 Vendor: Apidog Team <support@apidog.com>
 
 Package: chatgpt
-Version: 26.1218.102019
+Version: 26.1218.151242
 Architecture: amd64
 Maintainer: OpenAI <support@openai.com>
-Installed-Size: 1610461
+Installed-Size: 1610436
 Depends: libasound2 (>= 1.0.17), libatk-bridge2.0-0 (>= 2.5.3), libatk1.0-0 (>= 2.32.0), libatspi2.0-0 (>= 2.9.90), libc6 (>= 2.28), libcairo2 (>= 1.14.0), libcups2 (>= 1.7.0), libdbus-1-3 (>= 1.9.14), libexpat1 (>= 2.1~beta3), libgbm1 (>= 17.1.0~rc2), libgcc-s1 (>= 4.2), libgdk-pixbuf-2.0-0 (>= 2.36.9), libgl1, libglib2.0-0 (>= 2.49.3), libglib2.0-bin, libgtk-3-0 (>= 3.9.10), libnotify4, libnspr4 (>= 2:4.9-2~), libnss3 (>= 2:3.30), libpango-1.0-0 (>= 1.14.0), libssl3 (>= 3.0.0), libstdc++6 (>= 9), libtss2-esys-3.0.2-0 (>= 2.3.1), libtss2-mu0 (>= 3.0.1) | libtss2-mu-4.0.1-0t64 (>= 3.0.1), libtss2-tcti-device0 (>= 3.0.1), libudev1 (>= 183), libusb-1.0-0 (>= 2:1.0.16), libx11-6 (>= 2:1.4.99.1), libx11-xcb1, libxcb-dri3-0, libxcb1 (>= 1.9.2), libxcomposite1 (>= 1:0.4.4-1), libxdamage1 (>= 1:1.1), libxext6, libxfixes3, libxkbcommon0 (>= 0.5.0), libxrandr2, mesa-vulkan-drivers | vulkan-icd, xdg-utils, xz-utils
 Recommends: git
-Filename: pool/main/c/chatgpt/chatgpt_26.1218.102019_amd64.deb
-Size: 540888730
-MD5sum: 2d9c841096b9977cd5bdf833f3d2f03a
-SHA1: f80951dcde2e9069595d78155bebd49f9935db96
-SHA256: 1b51bd484ca2c148fd7bee1f10254dce95750dc8c8853d6e8aa9c10072b6e90b
+Filename: pool/main/c/chatgpt/chatgpt_26.1218.151242_amd64.deb
+Size: 540922370
+MD5sum: 76bb474c718eaa851d46135b11f40395
+SHA1: 0679cf321baa06e879d31a96834f705b31c067e6
+SHA256: 351400df263cf2c7ee3590b8ab3f9cf0dbbd81bcdcf665069441114439b5dcd9
 Section: utils
 Priority: optional
 Homepage: https://developers.openai.com/codex/app
@@ -42,10 +42,10 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: libc6
 Filename: pool/main/c/codex-cli/codex-cli_0.180.0_amd64.deb
-Size: 148196520
-MD5sum: 7e63c3e86d54894b379f9c4ab9ef6e22
-SHA1: 67f72c97dcded064ec7d6d805326526791e22f86
-SHA256: 13120fcff3b8f975fc548e696d494a2a71d6d7e747e40f38394ddc61f315bc60
+Size: 148196528
+MD5sum: 16a76d418a4ab0d15a8e3617df6ee4ed
+SHA1: 4f1c79f955bf049e64e0ae7d04140f2006a0c231
+SHA256: 0410da369b0058fd3657c53a03947a454070b1b543a7d3e303b28b5407749bbb
 Section: utils
 Priority: optional
 Homepage: https://github.com/openai/codex
@@ -171,14 +171,31 @@ Architecture: amd64
 Maintainer: Personal Packages <hello@babico.name.tr>
 Depends: python3
 Filename: pool/main/h/hf-cli/hf-cli_2.9.0_amd64.deb
-Size: 5272056
-MD5sum: 62dff24653c1a3669b7b2923384b79b3
-SHA1: 31b43f8ee5e74c85a3b6316b6da52c08e566ca43
-SHA256: 93b2392d879f74602b94c1312fb767266b88317d301187c73e628ed8a5b90b2a
+Size: 5272028
+MD5sum: 44502a313e6e226d6c2a11a4f71921b9
+SHA1: 88a244cd6c919fc075eb1ecdaac777c3f50e6b19
+SHA256: ad770aef545d6d819dd451f737415d3bf5456a2aad7dc9445cc149c542358c66
 Section: utils
 Priority: optional
 Homepage: https://huggingface.co/docs/huggingface_hub/guides/cli
 Description: Hugging Face Hub command-line interface
+
+Package: matty
+Version: 1.8.1
+Architecture: amd64
+Maintainer: Matty <https://github.com/karyalabs/matty>
+Depends: libc6 (>= 2.39), libxcb1, libxkbcommon0, libxkbcommon-x11-0, libx11-xcb1, libwayland-client0, libfontconfig1, libvulkan1
+Filename: pool/main/m/matty/matty_1.8.1_amd64.deb
+Size: 28471336
+MD5sum: b5534000a7c19a1e3c49fa61ed7db12a
+SHA1: a9353ac81bf53cf47a3a015fab38d5aa5f6e9ffc
+SHA256: 9ceecf404b511b4dbc9138e59bb1f96d5f1d5914cb78c4ae5f7f01e2e118837d
+Section: net
+Priority: optional
+Homepage: https://github.com/karyalabs/matty
+Description: Unofficial native desktop client for Mattermost
+ Matty keeps your Mattermost channels readable offline, opens fast and
+ works from the keyboard.
 
 Package: opencode
 Version: 2.7.0
@@ -201,10 +218,10 @@ Depends: libc6
 Conflicts: opencode
 Replaces: opencode
 Filename: pool/main/o/opencode-cli/opencode-cli_2.7.0_amd64.deb
-Size: 107662994
-MD5sum: 6034783d9615dadd6c3c7f1cc2707e22
-SHA1: df39ef53f02b2d7db77bbc1540bb79586267549a
-SHA256: 0d3543cfd709fba99e13cd859e301e5416e4b18fda14bbf4684a3a30b4f34081
+Size: 107663008
+MD5sum: d3746d5b868d56a3ff7ff5b937360cd6
+SHA1: abca07ed62f0c73c6c035033f8527bcf5ae3b5dd
+SHA256: f2ba79ebab62cc0a62211766421618d7fb8661cf3edf12ea7b6c15042b0a7b67
 Section: utils
 Priority: optional
 Homepage: https://opencode.ai
